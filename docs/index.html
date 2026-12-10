@@ -344,7 +344,6 @@ form.add .full{grid-column:1/-1}
     const panels = ps.slice(0,3).map(p => {
       const boss = p.speaker === '사장님';
       const n = el('div', {class:'panel'},
-        el('div', {class:'scene'}, p.scene || ''),
         el('div', {class:'bubble' + (boss ? ' boss' : '') + ((p.line || '').length > 22 ? ' long' : '')}, el('span', {class:'nm'}, boss ? (cs.boss || '사장님') : (cs.guest || '손님')), p.line));
       // 인물은 말풍선 아래 남은 자리에 맞춰 줄어듭니다. 말풍선이 길어도 얼굴을 가리지 않습니다.
       const fig = el('div', {class:'fig ' + (boss ? 'right' : 'left')});
@@ -486,8 +485,7 @@ form.add .full{grid-column:1/-1}
       let who = null, scene = null;
       if (i < 3){
         who = el('select', {id:id+'-who'}, ['손님','사장님'].map(k => { const o = el('option', {value:k}, names[k]); if (pn.speaker === k) o.selected = true; return o; }));
-        scene = el('input', {id:id+'-scene', value:pn.scene || '', maxlength:'40'});
-        box.append(el('label', {for:id+'-who'}, '누가'), who, el('label', {for:id+'-line'}, '대사'), line, el('label', {for:id+'-scene'}, '장면'), scene);
+        box.append(el('label', {for:id+'-who'}, '누가'), who, el('label', {for:id+'-line'}, '대사'), line);
       } else {
         box.append(el('label', {for:id+'-line'}, '한마디'), line);
       }
@@ -499,7 +497,7 @@ form.add .full{grid-column:1/-1}
     grid.lastChild.append(el('label', {for:num.id}, '큰 숫자'), num, el('label', {for:cap.id}, '숫자 설명'), cap);
     let close;
     const save = el('button', {class:'btn accent', onclick:()=>{
-      const panels = fields.map((f, i) => ({speaker: f.who ? f.who.value : '사장님', line: f.line.value.trim(), scene: f.scene ? f.scene.value.trim() : ''}));
+      const panels = fields.map((f, i) => ({speaker: f.who ? f.who.value : '사장님', line: f.line.value.trim(), scene: (c.panels[i] || {}).scene || ''}));
       store.set(editKey(p.slot), {panels, number: num.value.trim(), number_caption: cap.value.trim()});
       close(); onSave(); toast('4컷을 고쳤습니다. 「4컷 저장」으로 그림을 받으세요.');
     }}, '적용');

@@ -36,7 +36,7 @@ SYSTEM = """너는 서울 강남구 개포동에서 20년 가까이 부동산을
 
 [본문 예시 — 사장님이 직접 고친 글에서 발췌. 결과 구성을 따르되 내용과 문장은 베끼지 않는다]
 "사장님, 주공5단지 철거 펜스가 더 촘촘해진 것 같던데, 본 공사는 언제 하는 건가요?" 다소 들뜬 표정으로 들어서신 손님께 따뜻한 유자차를 한 잔 내어 드리자, 손님은 개포주공 5단지의 진척 상황과 분양 소식을 차례로 물어 오셨습니다.
-(위 내용은 이해를 돕기 위한 가상의 에피소드입니다.)
+(위 내용은 이해를 돕기 위해 만든 AI 이미지와 가상의 에피소드입니다.)
 
 최근 강남구청이 개포주공 5단지 재건축 현장을 방문해 사업 추진 현황과 안전관리를 점검했다고 합니다. 오래된 아파트를 재건축하는 현장에서는 석면 해체 같은 환경 문제도 함께 살펴야 하지요.
 
@@ -396,13 +396,15 @@ def parse_json(text: str) -> dict:
     return json.loads(text)
 
 
-DISCLAIMER = "(위 내용은 이해를 돕기 위한 가상의 에피소드입니다.)"
+DISCLAIMER = "(위 내용은 이해를 돕기 위해 만든 AI 이미지와 가상의 에피소드입니다.)"
+OLD_DISCLAIMER = "(위 내용은 이해를 돕기 위한 가상의 에피소드입니다.)"
 
 
 def with_episode(episode: str, body: str) -> str:
     """에피소드 문단 바로 뒤에 가상 에피소드 안내 문구를 붙여 본문을 만듭니다."""
-    body = body.replace(DISCLAIMER, "").strip()
-    episode = episode.replace(DISCLAIMER, "").strip()
+    for old in (DISCLAIMER, OLD_DISCLAIMER):
+        body = body.replace(old, "").strip()
+        episode = episode.replace(old, "").strip()
     if not episode:  # 에피소드를 따로 주지 않았으면 본문 첫 문단을 에피소드로 봅니다
         parts = re.split(r"\n\s*\n", body, maxsplit=1)
         episode, body = parts[0].strip(), (parts[1].strip() if len(parts) > 1 else "")
