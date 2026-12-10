@@ -19,7 +19,7 @@ concurrency:
 jobs:
   daily:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
 
@@ -27,8 +27,9 @@ jobs:
         id: guard
         run: |
           DAY=$(TZ=Asia/Seoul date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/data/days/${DAY}.json" ]; then
-            echo "오늘(${DAY}) 추천이 이미 있습니다. 예비 실행을 건너뜁니다."
+          # 오늘 AI 글이 이미 있으면 건너뜁니다. 무료판만 있으면(AI 실패) 예비 실행이 다시 시도합니다.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/data/days/${DAY}.json" ] && grep -q '"mode": "ai"' "docs/data/days/${DAY}.json"; then
+            echo "오늘(${DAY}) AI 추천이 이미 있습니다. 예비 실행을 건너뜁니다."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 

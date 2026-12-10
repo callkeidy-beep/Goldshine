@@ -350,19 +350,32 @@ def call_gemini(cfg: dict, user: str) -> str:
     shape = json.dumps(SCHEMA, ensure_ascii=False)
     prompt = user + "\n\n아래 JSON 스키마를 정확히 따르는 JSON 하나만 출력하라. 설명이나 마크다운은 쓰지 않는다.\n" + shape
     errors = []
+    import time
+    body = {
+        "systemInstruction": {"parts": [{"text": system_prompt(cfg)}]},
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 32000},
+    }
+    # 서버 과부하(503·500)는 잠시 기다렸다 같은 모델로 다시 시도합니다. 없는 모델(404)·한도 초과(429)는 바로 다음 모델로.
+    waits = [0, 20, 60, 120]
     for model in models:
-        r = requests.post(
-            GEMINI_URL.format(model=model),
-            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-            json={
-                "systemInstruction": {"parts": [{"text": system_prompt(cfg)}]},
-                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 32000},
-            },
-            timeout=180,
-        )
-        if r.status_code in (404, 429, 503):
-            errors.append(f"{model}: {r.status_code}")
+        r = None
+        for w in waits:
+            if w:
+                print(f"  {model}: 서버 과부하, {w}초 뒤 다시 시도")
+                time.sleep(w)
+            try:
+                r = requests.post(GEMINI_URL.format(model=model),
+                                  headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                                  json=body, timeout=180)
+            except requests.RequestException as e:
+                r = None
+                errors.append(f"{model}: 연결 오류 {str(e)[:60]}")
+                continue
+            if r.status_code not in (500, 502, 503, 504):
+                break
+        if r is None or r.status_code in (404, 429, 500, 502, 503, 504):
+            errors.append(f"{model}: {r.status_code if r is not None else '연결 실패'}")
             continue
         r.raise_for_status()
         cand = (r.json().get("candidates") or [{}])[0]
