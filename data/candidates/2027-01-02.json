@@ -1,0 +1,3663 @@
+{
+  "date": "2027-01-02",
+  "news": [
+    {
+      "title": "구룡마을 화재 그 후, 여전히 떠나지 못한 사람들",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXZ2pBX0NMZXg5YlhLbjRHQXMtWnE1cHktM09Fd29nUDJULWRPenZYZXNOWmVXOWhSblBwUkE5bGJJZHp2SVd6LWM0dHg1MjRwRThxUDd1Q0hWYndZWjNGOFVTelBhSHNzOWlBdzln0gFyQVVfeXFMTWJFa2pwUFJRVkQxU3J0dWVFOC12VkxYTEF1Y0V1YlY3TktEbEt5Tllrb2FUalJRazh0ZWxOVGpnVEJ5TGJQc0sxSEFJRnphWi1YSkI2dlpXY1BiR2pLdTZPbjBlZDg3UDVUMk5LaUFuNXlB?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:31:06+09:00",
+      "press": "스토리오브서울",
+      "id": "a9aad9d7b5",
+      "source_id": "gn-gaepo",
+      "kind": "news"
+    },
+    {
+      "title": "[건설, 그 후①] 화려해진 아파트, 입주 후 유지비의 이면",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueU1UTGFjMVp6ekpRY2hPT1o3bmhDdTFzZzItMGxfMUsxM19BYkRhUWNKQ0ZTRE1URjhTVzhfMFA2Ty1LOElkUjhRU0h2SzRwOVdhTVJQeUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T07:00:48+09:00",
+      "press": "뷰어스",
+      "id": "228a9b028c",
+      "source_id": "gn-gaepo",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 전셋값 98주 연속 상승…매매가는 하락세",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14N05XVzNBbldHMG43ZU8yOXRTVkljdWZDaGw0NGxESGhTOVE0TU02ZGI0ZXRrLTRhcmFKVkRhaXdVRUM4dEVjZkRBTDFBMmRxUzZvZWJsNFJBeWRaQjA3aGNieWJXMjlxbDRsYlNXTG03Z1V0X1RJ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T06:05:00+09:00",
+      "press": "AMEET MEDIA",
+      "id": "82e91815ed",
+      "source_id": "gn-gaepo",
+      "kind": "news"
+    },
+    {
+      "title": "[발자국] 고층 아파트 너머 남겨진 강남 판자촌 ‘구룡마을’",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54dUVpbmllVDd5NXg1bWlhVUFSc3VWLWRuUm05MGt2WmxXdjRmUVMxa051MnRFSlUxZUI4R1FpT0NhazV6X0ExclpieW5lWWF3UHo1WXpzOTgwSHhsOUo2Z2Ffc0V4M1VWMTljT25oN3c?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:11:27+09:00",
+      "press": "투데이코리아",
+      "id": "8fac9be454",
+      "source_id": "gn-gaepo",
+      "kind": "news"
+    },
+    {
+      "title": "우리 아파트 재건축, 진짜 빨라질까? 강남구에서 달라진 것들",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iaVltbWxzSUFPc0NsdVg4ZWRnNWszQVc5ZGJ6LXE2YkdkUGdZdFlFTnB0djlkS1BvLXBUSHNrRG1qeEN3ZnlkMzlEOE1xdDZOVWJsR1czdmZBWU0?oc=5",
+      "summary": "",
+      "published": "2027-01-01T12:48:54+09:00",
+      "press": "아시아통신",
+      "id": "efdf2c60a4",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "다사다난했던 2026년 강남구…새해 과제는?",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MX0xWLVNxeHk3NzdxaVg3bkYzOHp5R0c0RGQ5cFYtQWxxbXQzNTlkajhUcU96dk80VXVwVWJRc2E3N2JCajlEQmhlalR4WnE3SmhsUm02aFg2MzZJaUppdGIwbXRKQQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T12:02:40+09:00",
+      "press": "딜라이브뉴스",
+      "id": "b7c88e7a32",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "강남구청 > 뉴스룸 > 웹진",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yci16NWFmMm5TX00ycGwwZk50ZmNEY3VDaEdpZEhqdUxwQno3eEpiODZiVUdQNjRTOHlJRThvTzRFelliejAxdTZPVFJwUm5mYnBTYWNPWDdnSDhqc2hQV1ZrVm52UFE0MHhRN1dSOVJQLVJzdkcw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:48:55+09:00",
+      "press": "강남구청",
+      "id": "52a971b026",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "2027년 부동산 시장 전망과 추천 물건｜지금 살까요, 더 기다릴까요?",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2tJQU4zOHd4R01kT0dwSmxMb0cxRmN1cEpicUIzYXd0bVhTWkRnazFsN21xZzFWbGZQaWQ5WnJKR0ljNmN1b3B1ckRlY2kxN3lXRDVUd2s3T0pPMld6eTE2NWhPb3I3YXB2Zmx5VGRULVNac0xvZEhMM0ZHODZIM2lzODU2cmtm?oc=5",
+      "summary": "",
+      "published": "2027-01-01T16:08:00+09:00",
+      "press": "네이버 프리미엄콘텐츠",
+      "id": "2e8ffa663c",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "삼성물산, 정비사업 수주액 ‘15조원’ 육박",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XNVdrODVPRk9WeFZDeG5CS21ONHRfMUQxMElmU1pmRjY1SDFtd09PTWJTTmd2ejlvbWVvYS1fN04yZTVvWXlPVm1zeTJtaTFrNU5zeUFKckhDR3h0SHpKWk5fSU1KQVgzOHhz?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:49:43+09:00",
+      "press": "시사오늘",
+      "id": "c17a7b2903",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "[2026 결산_10대 건설사①] 올해 어디를 수주했나...정비사업장 86곳 전수 지도",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tZUJTTDBIUWZJRHdCMVFZTTVMSWtWVFBtV3VORlJKcHE1dGpnZWo3eGZfekdONGdpWEo3aVo0VHdWeE9DVXBqMUFHU2FrTHhOdWl0aHpzWnRGT19yRjEwc240UlVENFNSeVZiZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:43:21+09:00",
+      "press": "데일리하우징",
+      "id": "eb91ccf2b8",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "허윤홍의 '선택과 집중'…체질개선 효과는",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3bGNyYzByYVpLTjV1MlVlNlJObm1fOExjMjRKUk9td0JRa2lrN0RYY1Bod0FkWlNaV3VMcEtZVmdiODI1VnNJMUVyNmd4OTNF?oc=5",
+      "summary": "",
+      "published": "2026-12-30T10:53:00+09:00",
+      "press": "톱데일리",
+      "id": "05e7933369",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "62조 쓸어 담은 건설사 6곳, 정비사업 수주 ‘새 역사’ [2026 결산/도시정비]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Zc01lTFNrd2EwN21oWHJrN05XcTd0a0g5Z0l3b1JtanlYZzZrY0JhYi1rdUxGTTVRZ2dSa1lkNGpfTDAtSGI0WlF0M0pKY01NZnJKa0pyUkRCS2IwMmMxd0pIaS1KRGJkZlpJ?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:32:05+09:00",
+      "press": "시사오늘",
+      "id": "6a1200354f",
+      "source_id": "gn-gaepo-rebuild",
+      "kind": "news"
+    },
+    {
+      "title": "\"16억 갭이 2억 됐다\" 난리 난 집주인...1년 만에 뒤집힌 집값",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVTNJUG1zYWtOdldkR1pxclBzUkJTWTB5bkJRYUcwcGJXeW1MVmd3TTViX19yR0NUaHF3dHhDNHZpalNyVG1tZEpOLVZ2aVdaQUVHRW9qRElKZw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T09:00:00+09:00",
+      "press": "파이낸셜뉴스",
+      "id": "736ed8e5d7",
+      "source_id": "gn-blesstige",
+      "kind": "news"
+    },
+    {
+      "title": "남병규 (전직) 전무",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jZ2tsY1ZtTDUxaHZNVC1NMGEweTRubkhDbjFZWlRFY09UeDJSRDRSakhEMFNpUnI3cmlvSmR6Y2tFV3AzTS02UVAyeE5ocUpjNFRIRzE0X3poakJ4eGY2SWRueVZSU0oxUjZBT3NHa2VfNUx1QTZz?oc=5",
+      "summary": "",
+      "published": "2026-12-30T21:50:00+09:00",
+      "press": "스카이데일리",
+      "id": "20219943e3",
+      "source_id": "gn-blesstige",
+      "kind": "news"
+    },
+    {
+      "title": "동탄 아파트값 누적 9.57% 상승…전국 시군구 1위",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiOVNpZGZRRk1vWWZFZmhwUkpzWUhSbnVOMm9NOV9MN09ld1ctLTQ4bHE4c09vT2NxOTdQaVI5eFo3SXFlLWRkSXB5OA?oc=5",
+      "summary": "",
+      "published": "2027-01-01T15:22:00+09:00",
+      "press": "재경일보",
+      "id": "2b6e7c6ab1",
+      "source_id": "gn-blesstige",
+      "kind": "news"
+    },
+    {
+      "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MYnlPOHM1MldjQmh5TkEzQUhKNzhQMDdVdE9jWEgxZURoUzJvU3BmWDZ1NzJjYTgtRWotLUxwWXUxYnlJeUdFS3lwM3VLdXVFOHlacmt1WXM2Zw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T17:38:15+09:00",
+      "press": "한국경제",
+      "id": "aa128e43c6",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "내년 집값 상승 1위? 강남은 10%만 골랐다…전문가 75%는 ‘여기’[2027 주택시장 전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaWd6VFptcHpZWWp0cWRoYUprUGVIZXJQYnNWUEpjTUZDMEYzY0NyYVNJRkczNGxsYy1nR1g2WFlBX3FPQmlXMUNIcmswdHJNXzhKMVdR?oc=5",
+      "summary": "",
+      "published": "2027-01-02T07:00:00+09:00",
+      "press": "헤럴드경제",
+      "id": "721cc31480",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "강남 3구 떨어질 때 성북 18% 뛰었다…서울 집값 대반전 [2026 부동산 결산]",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHcHRzdTdLN19iNDRXdklKQ3I3WFNncGhER1ZGVm84Ulh0YURRVEFESi1TdDdWYU81Nm1tNUNxdldRM3ZzcndvVGV5VnpoM3N0Y0E2Nzdma1NYS3dfNGlaWDZ0X1ZzM3NaMGFXX2RjVdIBc0FVX3lxTE0ya21SYUxSN00wUVRIY2FwckpjbTJvV3RRMHozMVpBN3hUbVFCdURiT1ZlclMtdG1lRmFQWktsTDFRZ0oxN1c5YTRVWlZ4Nk54WTJjcnBodFFJdTRpNFBIM0JlVHliWGJabXNFcDBOVmhBaE0?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:46:02+09:00",
+      "press": "시사저널",
+      "id": "476fc3b7d9",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "\"압구정현대 100채 살 돈 벌었지만\"…심형래의 강남 부동산 잔혹사",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tUDJBb2tZelhCSG5SNVRLUTVjWWx0UFhRZUpIVVRrV3RHNnI2d3EzZnppQWhPdW5ORnp4VkowWk9QcDVPNEwwWXBkT1h1QzI4dWY0cFdfalcwVTBDQklWag?oc=5",
+      "summary": "",
+      "published": "2027-01-02T00:00:00+09:00",
+      "press": "뉴시스",
+      "id": "e8164cb233",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "“4~5억 낮춰도 안나가요” 강남 집값까지 떨어지는데…전문가가 제시한 매수 기준은",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Kd2hjR0wtemwwYVFORE8xS0ZzeDg0aVNreERYaGRPdnFaN1NBZWRRNWdLWHdvSk9HWndwRm8xSmtmdFRxY3VJLU1yMGFibW9Q?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:10:08+09:00",
+      "press": "문화일보",
+      "id": "851c3cb51f",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "이 대통령 \"강남 집값 엄청나게 떨어져…일정 가격으로 사줄테니 분양 걱정말고 지어라\"",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzdqUkp4SkcxZEtDWDVvdFEzV3BBeG05dl9xU2oxMlhrN3NhOUxrUXprQjNka191d05QeThUeElvT1NRaUtfaXMtRGNfZU9WUHZ1RkxiX19KaFJTMHhteks4OGEtci1KRXlQSlpmSGtIbC1ET2VjVk9xWE5Oa3Y2X2FUTlJFeXh3aTdiSm5aNzVBcVpVR1M3UGNnRVI5YUdYR2pBVnd5aVZUSmNJa3daUjZRM19YNVZydVEyYg?oc=5",
+      "summary": "",
+      "published": "2027-01-01T03:21:27+09:00",
+      "press": "JTBC",
+      "id": "0ff0318974",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "반포현대 재초환 1인당 2억원 부과…내년 강남 집값 어디로",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Gd21kOXVUeWhtMDdwX3g1eF9kSFlZLVF0VjRIYnRMUHNEQkduanZlbnVDOUN2NTFQbDAtMk5fdGhjcWx1X3FFWlFKanlEOWxYTHJ2QVNWLWhkMjdabzk5MmF0cW9PVlRDTFpB?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:57:54+09:00",
+      "press": "대한데일리",
+      "id": "2b57e0d557",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "올해도 서울 집값 '온도 차'…강남은 세제 부담, 강북은 전세난 변수",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tRTkxTUN6V0YzTVVIZTE1MGNLTnNhMXlkQXZGUHRNUloxUE5tZ0VNRkVDbTIya0JYbGQycGstVDFrNF8zYUhJV0Q0c1lpbXAxcDdrTmdvcmdxTEk?oc=5",
+      "summary": "",
+      "published": "2027-01-01T05:05:00+09:00",
+      "press": "뉴스1",
+      "id": "fb117de048",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "\"강남 떨어졌을 때 갈아타자\"…마포 대장 아파트도 호가 2억 '뚝'",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BMUhPREVGWDNuNHhGZUhhTU5kalJodkpoVXZNX0NUR0NOckVWTVhBM3VuWHRoN3Jxd3I5QzhVSF9yR3JJbGpOQy1jVGtGTGF4a1Z2ZWRDNkg2dGpwTElDbmxONDYzckFleS1LRkIyYnRZTG5QZ2RKT3QxbXhXeUXSAXNBVV95cUxOZEdIOVhZSFRhTUhCWkl1bXNoZ29sWEppZlZWUzFuUmJvWG1BTEZsSXBtc0FEc1dyenFKVU5VcDhweU5hNlBMLVQ0V2JwUVNuTXF4aDk4dTltc01JUVZBcThCT2hzUG9ILTREc29vVlFYS2Mw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T06:00:00+09:00",
+      "press": "땅집고",
+      "id": "95c008e446",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "[지식의 발견] 세금으로 강남 집값은 잡았는데…오르는 전월세는?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qeFV3MHZ2eVF6R2tzQnUwMHQ2VzhoTzZGSVNSbEhXM1o3SFZfNEJoelMycWNldTlpNVFDWHpOaDlFdE9XOFZLeVpheTFYbFFLTHVzU0Yza0NPczltRFhnbW9GbkhHcEtpRHfSAWZBVV95cUxQOUZZUkMzMFRRcDlnXzNLZVBPZzNseVhlMnJlcmJRUFE0VWQxaHJ2NWd3Z1pTZHNhRjJmOFh6YXFxbjMtcHQzSWQybGJxZEV6eEg0S0tDOGVlUjJjeWxLbVV6eV9Rbmc?oc=5",
+      "summary": "",
+      "published": "2026-12-30T21:31:49+09:00",
+      "press": "SBS 뉴스",
+      "id": "c02e071ff9",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "강남불패 깨진 2026년...외곽·전셋값은 뛰었다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iQm01QXVxSW1PNHRIYUtzaDI3d2ZnazNSQ1ZLd0dfVnNpSEZOVmI5S0hacFNkSVo2SlRLRzk2S1NqbWZzS0Q2cVNaTEZoWF9wakc3ZUctcEdVbHVJcFE?oc=5",
+      "summary": "",
+      "published": "2026-12-31T18:58:00+09:00",
+      "press": "YTN",
+      "id": "b5603b2254",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "[부동산 연말정산③] ′강남불패′ 깬 李정부, 남은 과제는?",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zRkRhXzM2c0FfdGwxcXl6cGx6YVU5SjRsWGt1bzFhZF9ZUmdGS0Vud2k2Q3pENmJ0dkZ2SWQzSjIxNjN6aDdmM3daNHNkNHp0TzZnb2Rna9IBU0FVX3lxTE1TTHU4U0FDTElyOGQ3NllVY0hyaGwyTVA4OHhYTmlBZXVGeGcwOVp1ang1ZEdQdjFBdmFOc2FyVzM0SmxvOFR0QkFmVDVtZ1hubGhN?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:04:17+09:00",
+      "press": "KPI뉴스",
+      "id": "4d6330b453",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 5주 연속 하락에도 낙폭 축소…강남3구 하락세 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mWkpKdy0zbHdiQ2hsQWtqd2JRbWtuWVBFd0w1QkVaUG4xTUpJMDdPc3pfSjlvUy1HcENYUk8tdng3MzBROHlpbWxBdXhvRXNhQUs4MWY4VTFKUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "아주경제",
+      "id": "c6204d68ec",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "\"강남 집값까지 떨어지는데 지금 사야 할까\"…전문가가 제시한 매수 기준",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mbTNjR1I1UFhEUUI4anVXZXZXN2g0dExhdGZfd1RycWlkYVNGWWZLcnRqeklzdmV6RTU4U0lHZDR4dmlRRE10M21WSC1vTTNCLXBkMmptamJyOEJZNWhpU3hkdTFwckN3N3lTN2VCNWhuRkpXOVp3YtIBeEFVX3lxTE9mbTNjR1I1UFhEUUI4anVXZXZXN2g0dExhdGZfd1RycWlkYVNGWWZLcnRqeklzdmV6RTU4U0lHZDR4dmlRRE10M21WSC1vTTNCLXBkMmptamJyOEJZNWhpU3hkdTFwckN3N3lTN2VCNWhuRkpXOVp3Yg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T06:00:00+09:00",
+      "press": "뉴시스",
+      "id": "561063cb36",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "강남 집값 얼마나 더 떨어질까…전문가 70% “반등은 하반기 이후” [2027 주택시장 전망]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUVl6bmlDcFhLUmh0Vi1jeWdtTm5WQ0lzYUNUc0VtQlVUOGZUVFk1NEdRd2pXaE1ma2RpZ0pENXh5SmtIWmRjOEd5bUFocXV3SS1XZm5B?oc=5",
+      "summary": "",
+      "published": "2027-01-01T07:30:00+09:00",
+      "press": "헤럴드경제",
+      "id": "e4193a069f",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "18년 만에 뒤집힌 서울 집값..\"강남은 -0.72%, 성북·동대문은 20% 폭등\"",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzbjR4TnloSDRWNXVMNFBRM3ZzcW9NRkJ4MDItcDJPeHZhUUhULXoyWjUzLTBIT01uM1BEX3pGLUY1aE1xN0NuVXMzb2o4ZlRueERQSEY4anhua1dXbGhWTm5iYjJvTzNacDY4QUZ2QmFVVmtHX3pvNEhCYTBwX0HSAXNBVV95cUxQT0JoVlhhUHJUXzlQOWxDendNTWhWdTU1ajRzWTZ3Q1NXUkpDcVNfYi15T25oUDdZTEFRSU5LNl9HMUxwamJidW13bzhEQ3pQekVvRF9OYWdfNnhMOVNqY1h3OXJkRlFjMWFPWU5iNHVOYXRR?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:36:24+09:00",
+      "press": "땅집고",
+      "id": "5ea2033d63",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "방배 신축 40억, 내년 5월 45억 전망…강남 주춤할 때 노려라",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lNGtMZWwzdHkxQVRrb2VCUTlWS2dmZER0SUx2aW1xblgxRmRUa1NLUEg4UVVsWENVQ0dLMUpPcXNkTkZsbWdYLWlmdWM1NEctMGVXTkhkVnRBVXRSeGVqaHVnXzRtSGhDM2V3RC1GZkZSLVU?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:00:00+09:00",
+      "press": "마켓인",
+      "id": "897fe32987",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "강남 누르자 외곽·전세가 뛰었다…2026 부동산은 '규제의 해'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcTVNLU8ycENoZi11Y2ZqRG5WVlJMNTNfNW16Z0szdVZZYlJFNGJRVk5vOTZVN1FuWlktTWxzbHBSRFNYd19RM05GTklvZGVXVk04bl9WOUVVQQ?oc=5",
+      "summary": "",
+      "published": "2026-12-30T16:26:45+09:00",
+      "press": "파이낸셜뉴스",
+      "id": "bba2d36e13",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "올해 집값 떨어진 곳은 딱 여기뿐…작년 21% 뛰던 송파마저 꺾였다[부동산360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNnY4dGRsQmNMM1hpVW5DQUhGbThpR25ZVXl2M20yS1dhT191Y2tGVWNyWjN5b0UyQndJOEtnSGx2bFlLRmlvbFZuN0lQRmlPNlR5Q1p3?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "헤럴드경제",
+      "id": "d2d9427a2e",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "‘집값 5년째 하락’ 일산…강남·판교도 없는데 공공기관마저 떠난다니 [부동산360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tYnhlR3lIWjJ2R1FEWUZ2VUFHd3pvcU5rTHdROEVJQnZ6ODFFYUZQRGdaal9OVlJvd1gzeHd5aXBrTlZsQXk3ellSMWNkMlczTnNTWG13?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:30:00+09:00",
+      "press": "헤럴드경제",
+      "id": "87cfa1374b",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "반도체벨트 동탄·영통 집값 고공행진, 서울 강남3구는 하락 전환",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwSkZDWV9ZcHFzQVZHbzRLRU04Um1US3NWMXF6cDBRc014TDlPUDZtaXZDQmZMcTA4QXAxOElwUGRFM1lLZTV1cHJZX3RXYmhUZ01SM3ppdWRyQWx0Y2JXckc4aEJJOV9qVkM0?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:57:00+09:00",
+      "press": "kmjournal",
+      "id": "292ec9f978",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 지형 바뀌었다…성북 1위·강남은 하락",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VRTdyaUhGRG56SzcxdGxtM0dlLUlRQWZ3dmgycnpIQVk5a04wblhrOUdWS2NxTDA4RnIxNjNveV81Zjh1cTBWNWNBOA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T12:45:46+09:00",
+      "press": "재경일보",
+      "id": "0ebd19be6c",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "올해 집값 승자는 동탄·성북…강남은 4년 만에 하락",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBeDdqMVRsSXo2TWZhbHlsOXJuUHU0VjlFc1dPcDFIWDdYcEgtZks5VDlYM1VDX2hqeHFoRjduWW5JbHlKeEFuV1VlQQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T07:43:00+09:00",
+      "press": "재경일보",
+      "id": "b618e3019e",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "[신년기획] 강남은 세금, 비강남은 금리…2027년 부동산 ‘옥석 가리기’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jN2Q3d3Z3ZDNwZzdpS25OQzBBajFad3hxR0FyOVU2Y05jY2tGc01acHZzdmk5dVFXN1lmeVZ2Y0hUU1BYRDdBdmVVY0hDZWlBSlVCNDA3QUpFbUxLUmh0RVV4OA?oc=5",
+      "summary": "",
+      "published": "2027-01-02T09:00:00+09:00",
+      "press": "에너지경제신문",
+      "id": "19287c7f06",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "8% 넘게 뛰고 하락세로 마감…올해 서울 집값 흐름 보니",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4dHdvY2x3eVctR2pJNUQyaU43MmlZUDNvMVVWV2ZxSFlzclpzLVZaMUQ1aTBWTU9KNG1uWFdsZm1UaXlmOVQ0b3RXWGpLc3kwbFFuYQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:06:00+09:00",
+      "press": "이투데이",
+      "id": "715e5cc857",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "강남 주춤하고 외곽 뛰었던 한 해… 서울 아파트값 5주째 하락",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54WWZMZlZ2akcxVWJwX0Y1TDlJaVdpd1pSVEdoeWk4ejRERTV3N25LWXI0VDV5QUhVR3JjUWwwYkZzSW0teS1RdFJzN0NEVnV2NHp1RnhlQVU4aHN6TU5YY0sxT1JIcENoSnc3Rk930gFzQVVfeXFMTk4yME9hMURPQl9ieTRjWHhoMXRJSThHbTlQdFlHeFZQcThIYkljcW9IQ1pmSEU4dEJNWVdPWTNOUEpidzk4ZUc1LXRmLXpWZ0VDUDF0SVdpSnNsbGhtbE1DRFloTmZ0OW01Q0IzdnBoTG1uYw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:30:00+09:00",
+      "press": "한국일보",
+      "id": "0f55d6dc6f",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "Adieu 2026… 병오년 건설·부동산 10대 뉴스는",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBraGtMQVJZR2dmUW9aamJiTTJqdWtDSVlCTzhSVTZQUVZLVi1vdXZmTTRCaG5WbFNXUEZHQ21RSkl0bDhSUlNhVm5qYnFTRUVkNzRJT0tFWUhESk5WWW5F?oc=5",
+      "summary": "",
+      "published": "2027-01-01T07:00:30+09:00",
+      "press": "MTN 머니투데이방송",
+      "id": "67ec3f06cb",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "[지식의 발견] 세금으로 집값 잡는다? \"전세계적으로 한번도 없습니다\" Ft. 김인만 소장",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUEFLMzlTS1h4NWNTbFF4aEhOOC1JZE9Xb25WSmRZYTJHeXk3YXVZbE9oSTB6M0tnaEFvOFdsTlJvY0ZfRGx2SWFLYVZwendBWXB2WmttVi13MlI4RndPUmpmZmVVdHVnYkdqaVI4S2VicldwZUk5Wi1iUm5NYjYyczRfUktzR2M3Q0JNRU52SdIBZkFVX3lxTFBoUzV0dUViWk5vTUpDdFYzS19RSDJ5V3BWb09wOTI3T3hzUFM5c2xuYkpMWFZjczZwOHZRTl9JdUxVR1prUU1rMUM1dDZsbUpRNnhNVTg3akZkRFJyMHdna3NlWGEwQQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T10:00:27+09:00",
+      "press": "SBS 뉴스",
+      "id": "504f0aae16",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 5주째 내리막…작년 송파 뛰어넘은 동탄, 올해 25%↑",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55X2ZBcE9INEpybkY2UTcwR1NJLWE4R01TVTFaNTU5T25zWkdBV0JGS2V1UmYwc3ZMSWNacnVSWWRMUWxpdVJabEY1LVdfOWh1WDJNUWJweDJ1UQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "파이낸셜뉴스",
+      "id": "92bd6b75c5",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "9% 상승 축제는 끝났나…강남에서 시작된 집값 균열, 서울 부동산 운명은?",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qR054Zmh0T2xiZVFqVEFnVkRfV3VROVZrV3BPc1NZREtPYU9JYzZGUmhJZENhNnhDQmFQQnpvTEZoLU1YMUVKTDlybUZLVXNDYk440gFYQVVfeXFMUFpLcmczZW5ycUlwMTBfNUV3V3FFck5ick1sNkVGVldyX29jNTJXQzMzYm9qd2YwaThncWV2YU9yOXZnbHhIN1FDcHZuQjF1dTF0X2NBa0Q3bw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:32:00+09:00",
+      "press": "SBS Biz",
+      "id": "d35bf31df7",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "12억 넘던 아파트가 2개월 만에…버티던 서울 외곽도 '술렁'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGT2hlbkt5SGoyVDF3U0lxYXBLNjVxc2QzZlQ1ZlJ2RU0yM01uVWhfUzUxb25TMzZfbHJtakpYY1JjbV96QjJMWTdrTjBOMFBpYmZTcTc4anJmUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:02+09:00",
+      "press": "한국경제",
+      "id": "5e73612458",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "'반도체 파워' 지난해 동탄 아파트값 25% 급등…서울에선 성북 1위",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISEZ1dERjWTlfWWtEdVp1S0NYOVl1MDU3WFc2MnFZLVUxUnhsdE9yXzdwX1Y5MDNrb1YyRFBaNmdHR3QtYnFlOXFNZUwycDJPYmZ0ckNXX0xPdWNoWjk2OTVXTjI4bG5CWXdyamhnSzlVbXfSAXdBVV95cUxQSHdlbzNXN25FbDRIdFVmWXJ1dTM4Z09xUFpsYjlzMk1Zc25mMGlFU1FvSy1kdXV4blotZlJ1S3NGWjlDWmQ5V3UtSm5xTW1pNGdqcUV3SWZzX0dmTklra3daMzhiZWY2cFlBNkZCYldHd1BzR1dGSQ?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:00:00+09:00",
+      "press": "스트레이트뉴스",
+      "id": "147fd6f438",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hYm5ybVR3Y19DSmhONi0wOXVqbU1BV192cDhTLUVmYUJDRW5EWFpyaE1BeGM5SVM0Y0tvOG5UYmxHZVZ0eVp5Yk9hWU5RWU15MW42S1FMS0d4QQ?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:46:52+09:00",
+      "press": "한국경제",
+      "id": "b8e23dfe69",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 상승 주도한 성북…강남3구 동반 하락",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DWWx2WGdVOUlrOHNTWVd0SDNuc280LVVOS3hEQ28zZkxVOENyUWpCNUhVQ1VZYVVrMGo4c0ZKV3I3SW5DWG1pc3ZEcG1WU09QSFJwSUxXbC05Y3RSbGFyOGJwMzdtMEFzN0FNZQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T17:20:45+09:00",
+      "press": "스페셜경제",
+      "id": "533f8928c4",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "“강남도 아닌데 이렇게 오를 줄은” 올해 무려 24.9% 폭등…집값 상승률 1위 찍은 ‘이곳’",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xdzFtWjhhVXgtbEFlTHlldmlUQkQxUUUwaGQxaVpDWGhEWTB0TmpMWGtJa042aUY1NGlZemhXTWE4V25CZzFSVVZySWtOOEFHc2440gFTQVVfeXFMTzF3MW1aOGFVeC1sQWVMeWV2aVRCRDFRRTBoZDFpWkNYaERZMHROakxYa0lrTjZpRjU0aVl6aFdNYThXbkJnMVJVVnJJa044QUdzbjg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:42:28+09:00",
+      "press": "서울경제",
+      "id": "124feb9299",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "지난해는 송파·올해는 성북…뒤바뀐 서울 집값 상승 1위",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hQ05yWjhjSmdjTHRXT205bUZJQzZVakFTWVlnei1TMFB4SU0zMU8tRF8yNHZ6V1FYZ0tTM0trWm04M3dXc0JUSkZJMG1NdVZQbnV5MlpqbXR0Q041bWVRRFdEZGJsS25YNGfSAW9BVV95cUxNY0pPSldMc1p1ZjBCd1JTbmJUdm1rVW5YOFhac1plN0lqVENjN2lCSVNOZ0xZZDZ6VHBrOHpaU0JFdXFXazBYRjlJSkNrdUxDbzVLTURnR0NlSkd2VXMzTVFpMy02QWlYYkhyOVhLSjA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "머니투데이",
+      "id": "52a9d5bce2",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "반도체가 벌어준 '골든타임'…경쟁력 유지하려면",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDRlenp2U29tLUtDdC1CSkU5NnMtQlJFY2FvTFdhUGk2OWRFZ2FsS1ZoR0dqNmxMNDNsT21NZU5zYzNlbmtZXzN1SzhRRjB4RzU2UnJBX19xSUhQN1F1YzBPbjBqazk4d2cwdlh3UEhaYVppMmtkVG45M0pTZlFBdlktSHkzakJGc3p3UkNoRVR3Mk1wdThn0gFmQVVfeXFMTzhxbTNrZ19iUU1HTl92YUMwM3JLUWFVSXRCNFNMeUpqYTdSNmxIVUdrNkxVLVJ0YUdVOV9pQkxrQmFWaHhlamhlNTZIMXlUdEs4NFNmVTluVWpKRGlDbmlrU0RXaUd3?oc=5",
+      "summary": "",
+      "published": "2027-01-02T07:07:44+09:00",
+      "press": "SBS 뉴스",
+      "id": "0660dd6b5c",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "테슬라에 맞선 한국 로봇, 어디까지 왔나",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOC16ZkJsRXFKUDNsTVpLNFliUnNkd3YwaU9HRFp1NjF6bWRRZTlUSFJzck4weGVVbXkzNGJQUTh2RmJ2NTlzakJadlRrNEtfdXA2VGJoQkRuTzZUR2gzeTRlMlNOUVBkQVBxb1h3X0tjaTFHdzY1aGVfLVBTdmEycU01T1cwVlBydU8ycDNjckR3MGU3Z3Bn0gFmQVVfeXFMUExRSUZtYnJ2QUhsdDNXM0VwczU1UWJMeHZjOEc4NV9iRlBnOXNzemxXdmZTNlVFb281aDZrX3JlTnVXSHR2NC1UbWZqWXpQZkV0STdkRmN6UkI1Mkg0YkVScndwbXl3?oc=5",
+      "summary": "",
+      "published": "2027-01-02T07:05:55+09:00",
+      "press": "SBS 뉴스",
+      "id": "5402439fee",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "새해에도 반도체·AI 산업 기대감 ↑…순풍 이어지나",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmE5eE15T2UzNzFTTms5c05oYzdnZ04tNE9MbzBvQ1Z0bm5BcnpTcUhXR1FTSXFEYjlFeHJiLV9mbUlKc3VkbGlLTzUtdkltdVJSR1ZnS1VYUlhkSUNtR2YyVkJObk5yc3ZoSTE3ZnRjRzNlNmNyV1dvbkxOUGJxcnhUTkRqYzlvZkFzTTFlMVc3UGJnaEdr?oc=5",
+      "summary": "",
+      "published": "2027-01-02T06:21:21+09:00",
+      "press": "mnews.sbs.co.kr",
+      "id": "7308469eeb",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "강남은 낙폭 줄고 마포·영등포는 두 배로…서울 집값 5주째 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wS3lqSWpKYUxoLVRkbEpTakp3emJ6UHVyUXVldnBIY1hvajgwOHNvS3lyQVJPdnU0TlRaZDhWbDlEaW9CcDZ2TUV2U3FMNDVaUTZGaEZBems?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:02:00+09:00",
+      "press": "세계일보",
+      "id": "6190a4cf48",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "반도체 빼면 성장률 절반으로…호황이 벌어준 '골든타임'",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTG1HdS1Ca0RfbXZIa1k3RUZUcFl0NFZ1MFcyNUh5bk1OendkWWlYQTV6TjN3d0lzN0VJOS1uaTgyazhJdGFubFl2TENRYXpFd1EwaTRheW1kaHFCenFLVlRSdzg1MHNWQ2xzeXlReGNZWjJHOGx5dmpodnJXaFFkNlEwUXMxc1Zmb252QzlVa2Qxcy1WODRJ0gFmQVVfeXFMTnhyeXIzdktfbFZMaDBvaTMwRWNBcFlvcUhiZ01pWkxBSUkzUHBiaXNlVGJfR0g3UFV5UVRvVkdGVVFzUDMzNDdyRHlYYk1TYlVBVWVMTDRzYlJJckgxM0FnTkxYdzlR?oc=5",
+      "summary": "",
+      "published": "2027-01-01T20:16:42+09:00",
+      "press": "SBS 뉴스",
+      "id": "b110bec76f",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "정희용 “서울 전세 매물 2년 새 28.7% 감소”…李 대통령 발언 겨냥 대책 촉구",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qSGxXZFNoaTFaX0VabDdhZTNzYVFSOEE5T2RwQkE2OU9qVF8zZHVGbFhHSUlxY09MbmlORGRnUEEzSmdOendiNWFYR28zYmVzTHgwdjFHbmJvN3o4OURkSnVJYkJaRlExb2Jr0gFvQVVfeXFMUHlkWGpWNjFYNGtpVzZ1SjJZQTk3MHZGcjV6NmlhUHp5MloxdXM3N0NEaEd2RS14MzdRdGZ4RHd0ZXJPR0xzY2lrQUswUFlhX2hzUGNZRDZWWnZzQ3BuU1VSX0laN3ZXMEdIU0VOQ19N?oc=5",
+      "summary": "",
+      "published": "2026-12-30T15:59:45+09:00",
+      "press": "더퍼블릭",
+      "id": "a219341d1e",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "서울 재초환 53곳 전수분석…비강남이 28곳으로 절반 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ycFZCeFpjSnROWTlHZTQwNHVGYndpVzhxLUd1LUltZEp4VVk1Z2pUS2hBaVZTS1E2LV9HWHhWeUhKeTRXZ1REcVBzM0pqb1hYTzBWRW0zVm5iS1h5bFhmT3llTWF1ck9k?oc=5",
+      "summary": "",
+      "published": "2027-01-01T08:36:00+09:00",
+      "press": "Dosya Haber",
+      "id": "50dbed79b5",
+      "source_id": "gn-gangnam-price",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…수도권 외곽은 상승",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40Y1l0eGdoZEU4UVliSVhURFJiYjZrTVlSd2hqeExCZjdrb2xsSHhFX2QxaXFWNGxZT1JOekRucFRVNXJjREVTUVJvbzYwVE1oVkEyNTVmS1FtSzRfVzBaaWVVdDJPeTBvUXg1Mmo0Vm4?oc=5",
+      "summary": "",
+      "published": "2027-01-02T10:00:03+09:00",
+      "press": "비즈워치",
+      "id": "b394e4b5fa",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "올해 서울 아파트값 8.55% 올랐는데…강남 3구만 하락",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wd25ZdWVEN096X2paLWRNWUtLOUFiMTI0M3VZNjg2aW40bVgtNGNUTXprV29USy1oNFlXNVFXcFNNWm53a0cxdWNOSGNpb1BEZkpDNGdrTQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:51:00+09:00",
+      "press": "브릿지경제",
+      "id": "d8453878a0",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "강남구 압구정동 현대7차 69억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtRkxDSFRMSm83c0lKZWFWT1RIREtPaXdxUU9SendMYk5aUFJiTE9hVE1TczNsT0tUai02VG5sQmcwcjJkZDVkbjd0N3JQWE5zMnE3STNaLVE?oc=5",
+      "summary": "",
+      "published": "2027-01-01T10:49:18+09:00",
+      "press": "매일경제",
+      "id": "6d1ed4f352",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 8.6% 올랐는데 강남3구만 '역주행'…4년 전과 달랐다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JRlF5T0dpQ3NQZjhGSERWX3B1TF9iejJtU0dQV0tRV0ItS2JpbFdFclVLSmsyN2JaSUZzTlF2eGF3SWxOTUZFVEhCMmROeXVyeTJSSVlISTJob19UUEkyTGY0T3pHMHVlQWfSAW9BVV95cUxNcU85cl9qNV9uN29nVkNPVGtXbFJzRllZNHpVcExnbUVaZ2hkOUdnYkFhNmlLdzBNQ2tSTVRFam1EdlQ2SG5XMDllQVZtUU0zaVpZY2I2X3RrNVliMUtCNlozRGdOb25lenpWOFl1ZVU?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:29:32+09:00",
+      "press": "머니투데이",
+      "id": "6d6c1fce04",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…올해 8.55%↑·강남 3구는↓",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMWxRYUlqc2pMYmpKYjhBSkxNTE1FZHhQWlV1dWZQNk5PVDRuR195aDJhVU5JWnNwaEQyY21VVkZxQjI5V3pSX29GZzhnUmpHbmFLWXM0NU5qRllZd0HSAWNBVV95cUxNWVZhNmxaYVlMR1J0R3RnZEVGdW1aTE1EN1RKcnlVSllsSHNjQWhwelY5dkxmOVNmNzhDcGNTX2VoSkplcEwtMURlVnhpQ2J3SHdaSFNlSjQ1NVFyU3A2dnNvYXM?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:04:00+09:00",
+      "press": "채널A",
+      "id": "81270c1065",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 0.08% 하락…송파 -0.58%·강남 -0.28%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsSktuUkMwc0NPc0J6a1FsUHZGMk1YcDNRTTYwcWktcm51WE04UjhiZFZQLXl0SFhpQVAyMXI1X3dwbnRaZWhYS1R6Q3o0SnZnM3ZpWEdQXzBUbWllUXlEUw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T23:04:07+09:00",
+      "press": "NSP통신",
+      "id": "4686924df1",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "올해 서울 아파트값 8.55%·전셋값 9.89% 상승…성북 18.62%↑·강남 4.75%↓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TMmJVdTJHd25wTHJEUlZRS3c3TWdfT0tZRWhKWVdzR1ZzRXZHN3Z4Um1td2NzOHVGY3RocDBLUHR0bjZOajd5NG9zLTJaTnlCenc?oc=5",
+      "summary": "",
+      "published": "2026-12-31T18:35:00+09:00",
+      "press": "더나은미래",
+      "id": "592cad2da0",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "올해 서울 아파트값 8.55% 올랐다…성북 18.6%↑ 강남 4.8%↓",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53MklibjRVZlJHbDEwMG5EbWxWNTJCWGVsWFlfaGVKZnVuMTVSRmFBZ3JzRkVNOG14Sy1sT01sRHROMEpnS3VaZWYwUWdGRnRYRTdQV1E0Mkt0WlFSaXVhQ9IBeEFVX3lxTE5VdmJFT1BYNmlwTDhFMmNvY2cwMlU5R1FtMkZmNXV1anR4N3p0QmQ0ZVhpN1owNFg0MmN4UXJuRk0xZWtWUUgwZkNMT3F1VTNwRDd1NHc2c3FOSU55SkU3ZkJkR1RUbGdYYjB6R1RPTURqa0staE0tYQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T16:19:37+09:00",
+      "press": "뉴시스",
+      "id": "b85656ff7d",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "[아파트값 상승 톱10] 서울 강남구 ‘PH129’ 등",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwSFlPVW9CMTRQSVRYLVZ0Q1J6U3lKLXZhc0ZQOFNMek80eUUyQV9jc0lpeVF3VmJUZjlrRzBGai1yRXVKSlVhNGR2OUNHSDYza19yUg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:30:00+09:00",
+      "press": "이투데이",
+      "id": "80c12410d4",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "노도강 아파트값 13% 상승...'하락세' 강남3구와 온도 차",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRTN5dXgtQjBXVUtELUx4Sl9MRG45UU5hckRKTnk2d0tKMl9LdmdMX1VQVkx6TDg5ZHZHYVJMa1BPUy1IRVRtZ1NGMHg2TEVac19zZ0F2Nm1lOFQyN2NMVDl4T3V3WHVjSXNpTw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:34:52+09:00",
+      "press": "뉴스락",
+      "id": "dfc15f3efe",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 재초환 53곳 중 비강남 절반 넘어… 한강벨트 15곳·외곽 13곳 [서울 재초환 전수분석]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWb2k1TDlGOEp5RUh6QVJ0VE1DOGZpdko4ZUNkclBpNkdoU0I1Y010ZEVLTjZPbmZuaUNWQWZKdWhjSllUQ3VTU1NDWGJJMVVIaTYzUWhTak9odw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T17:19:25+09:00",
+      "press": "파이낸셜뉴스",
+      "id": "611685bd27",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "\"4억 내려도 안 팔려요\"…한강벨트 대장 아파트 매수 실종",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFYUxSbjBySlZHYUZ4bUEwYmk3WXJ5RXBNMWlrUDdsSHdyRGxMV3RoUTYxVHdQZVhxemJ6T0RhcU95UFo1d0VTZW9kbG1WMmlLU2tHUmVQU3lsNE5HWDdLSjFSWGFJUE5IUWlodEg5bTBKaVVfWUZuS9IBeEFVX3lxTFBFYUxSbjBySlZHYUZ4bUEwYmk3WXJ5RXBNMWlrUDdsSHdyRGxMV3RoUTYxVHdQZVhxemJ6T0RhcU95UFo1d0VTZW9kbG1WMmlLU2tHUmVQU3lsNE5HWDdLSjFSWGFJUE5IUWlodEg5bTBKaVVfWUZuSw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T06:00:00+09:00",
+      "press": "뉴시스",
+      "id": "d5053f1665",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…올해 수도권 6.93%↑·지방 0.23%↑",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sSjd4dHI2eVA0eVpFWXJYSWJlLXlOVUZoSEJuYkMzMU0tLWlYLTg0MEJTMHBwWk0wMThhcEZDMUlPUEh5dHVGQUtaOHUxUjA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T16:37:55+09:00",
+      "press": "딜사이트",
+      "id": "42df96c41d",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "민간 통계도 서울 아파트값 3주째 하락…전셋값은 상승 추세",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlFlOUxHQXdHZC1yZWhrWGptOHlHcGhHZ2s5aGtaa3VPWi0zem4xUldsOE5rTWRfb1BINFd4dHVIdzZrN2lCOTh6aFlKLW1FTGhaUUN6ZlE1WnNINGNPSDczYkx5bU8wQjdNSTFRekpwUjZfazJTNXR6QjRKSGducg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:37:11+09:00",
+      "press": "이데일리",
+      "id": "75a6d7c60b",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "아파트값 \"더 내린다\"vs\"반등한다\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sVjk5LVc5MDREaV9RbW5rMXlHNE9zRVJKanJHX0tVWTVLNmxGTmpGTlNTMl9SZ2dCd3RBR19OVFJoTmxIdlpuTEtJeFdqSlZjOGViZTRuRlFJRldpTG1HRnVqWmk4djFuS0U3eEdB?oc=5",
+      "summary": "",
+      "published": "2027-01-01T10:00:00+09:00",
+      "press": "중소기업신문",
+      "id": "214c3b2442",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주 연속 하락 … 강남3구 낙폭은 줄어",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rbTF3Zi0zSXBaS2lxVDlCYmp0T0tZbnBGai1TLXhaakY3cFBjMnAtU1FwU3AzcF9TWU9YeEFvZGNrQU5FZHF0STlxUUNJb2JCT1BGdS16amt2RS1TbEFRWTBmbnhEUGpxV24tUDNjSWkzOVY4Mm95R0F1UdIBgAFBVV95cUxPcWNCb3hobmJ4dkxNajRDREZHdjFLc2NoOHF4SjM0V0VwaGZwTHdaOHpqMlVmTnp0blpId252cjNfMjNSTVBObGg2bkhMWUc5eWRFVGtHUk9xSmVxb1otTkM0bVhuMDQ0Ukx6S0cxZXQwUmtiTWE5ZTNiemNqTDNYTw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:06:29+09:00",
+      "press": "뉴데일리 경제",
+      "id": "85716b9f02",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 전셋값 연속 상승 98주서 스톱…강남3구 매매, 연초 대비 '마이너스'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzVzZW1uTHRqQkl2TXNiSXF2OWRtek11SEpjVWNSRVk0QlYxWVp4Qi01Sm5ScVl6U1JWMXJQMkdLekNrV2ZZeUdoeVY5TUJTTXR1N0plajg2dVdCZkhqaVRpSlpyb3k5ckprQ0N6ZkhkeFVtekE0NG82V2o3emRpeQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:03+09:00",
+      "press": "이데일리",
+      "id": "b702a1087b",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 '하락'…강남3구 낙폭 축소에 내림세 '둔화'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13UE5TOEVVSkdHWkwtOFRQZmxteE5XQTRXbnZfNTlpRy1wZ3JMRC1uM01zZndUaFpYZnV5MW8tR3hQTUxRdW9ralhaRE5nUUhrM3RxaGE1Ul9yUmYyZC1MS0JZNXItMXlLcVE?oc=5",
+      "summary": "",
+      "published": "2026-12-31T16:05:37+09:00",
+      "press": "금융소비자뉴스",
+      "id": "4846946e15",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주 연속 하락…강남3구 낙폭 줄고 중하위권 상승세 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NT251NDB2MFZSUTVJVnlQckhYTlFGODdnb1A5bm8zTkNCcmg5ZWNDVDRTbnI4ZGk2S2x4QmFkM2FVR2pCRFNTRVFUaUZNN29mQWVCRm14TDNZU19qamVCQkZYOXNEeWpN?oc=5",
+      "summary": "",
+      "published": "2026-12-31T19:00:30+09:00",
+      "press": "공감신문",
+      "id": "8127bf794e",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "“아파트값 30억 넘었다고 현금 2억 생기나”…강남 첫 재초환 고지서에 ‘부글’",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xNTJJRzhDc2ZhM01zakRSOVVYbHdNTWlEYlhoTmFsMHM4eWZ3VTBxUnlWMFdjZ0FOMkx0ZlgwSlhZTVNqMVgwSV9hTU5OMEY1TVMxdXZ1MEw?oc=5",
+      "summary": "",
+      "published": "2026-12-30T15:38:56+09:00",
+      "press": "매일경제",
+      "id": "ffeaa42e9d",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 2주 연속 하락…강남3구 낙폭 줄고 전셋값 보합",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLWU1xaG1idkF5QU0zaUpETGNlUy1Ib2JGb0xfTE1ZMFV3QW5abXpENlBSZlB3UGlxSm4xYVJkU0xMYkp2a1lqT0ZZZWJWSjcxTXJPc1Q5OUbSAVhBVV95cUxQS1lNcWhtYnZBeUFNM2lKRExjZVMtSG9iRm9MX0xNWTBVd0FuWm16RDZQUmZQd1BpcUpuMWFSZFNMTGJKdmtZak9GWWViVko3MU1yT3NUOTlG?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:49:00+09:00",
+      "press": "SBS Biz",
+      "id": "a160d50978",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "[위클리오늘] 올해 노도강 아파트값 11~13%대 상승···강남·서초는 하락",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ON2plcXNsTmtzUjdnZ1ZqMGRmZ3J3YkNSb1p0X2RXbm8tOUVzTUdIcEJlRTZMdGVZWWtEZ3ZpRkRpYW5LUzJLTG9uYUtQM3ZaUXpWb01uUzQzNWQtWHp0bmE1NUk2bWx0eWVVZUJB?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:33:55+09:00",
+      "press": "위클리오늘",
+      "id": "f6dfca0f6c",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "60억 압구정 현대 34억에 나왔다…'반토막 급매'의 진실 [팩트 줌인]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kYnJEVTdnSjdtYk9yMVRjY3YxRWFTeE40bGJGOUxCc1NTeGM5eUtGeE1OVlFuZU1pcDdzNGNZQmhEYjdYMHJPOExYSlNRcXo3VmI4RTF4c0xyZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:23:34+09:00",
+      "press": "한국경제",
+      "id": "4ecd3a0f11",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "[그래픽] 서울 아파트값 5주째 하락…강남3구 낙폭 축소",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95X2syOWRMTEV3dlNKdXBzUmVUejM4R2RIaW43aHpHUEl2N193MjAwWVZoOVViSFVBa2FEbU9XaE5KT1N4b3MzeHpxYXR2X3ZxeHNlRXpvMzlDU3BXclgxZkhlYW03eEJuYkJ2c2Q2U21LUUFpT25CTtIBeEFVX3lxTE95X2syOWRMTEV3dlNKdXBzUmVUejM4R2RIaW43aHpHUEl2N193MjAwWVZoOVViSFVBa2FEbU9XaE5KT1N4b3MzeHpxYXR2X3ZxeHNlRXpvMzlDU3BXclgxZkhlYW03eEJuYkJ2c2Q2U21LUUFpT25CTg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:31:30+09:00",
+      "press": "뉴시스",
+      "id": "9eb6438c36",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "집품 분석 서울 건물 조회 1위 강남…단지는 헬리오시티",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GbjNOdUdSSWpCcFhDd2h1REJoNVBwT2tCUEpnNHFTNnRRT2tHVGRIMWhFYUVic214ZVNLR1pPTndSX3Jmb0hkUjdfYw?oc=5",
+      "summary": "",
+      "published": "2027-01-02T09:51:50+09:00",
+      "press": "재경일보",
+      "id": "793f5b26ba",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…강남3구 낙폭 줄고 외곽 상승세 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtdm0tbXY5OUZwQW9PMi0yY1FkOVZveFB4dTR1eHBvTFRjOEFqVms4dDE1VGZhaGxBNjQ1QjA4MVVoa2hzRU5DMnMwUEVLZDhxRlNHUWVsdTlSanNLbl92SlIwQ1pkMXVn0gFsQVVfeXFMTnBrVVRxSTNYcXZISlU5Wkd5NnlJbXUwT21mQUVKN1pzUVZGQmYydnNYbDBrMDE5elYxOFNmYmRkQmtCdy1YaWxvMDBmNk9yZnlGelRpbGtsSDdSZ1BzM1NIUUo5V3h3LUFLRlZL?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:34:03+09:00",
+      "press": "직썰",
+      "id": "251ff35251",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "2026년 마지막주 서울 아파트값 0.08%↓…강남3구 낙폭 줄어",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TV0lYaVdmNXdsSDYtVlhBUXJMdzlSSFpmSGtoYjVvWWFHcUZEaldFZHRfNEVUbzhUSU1BaTY0WFM0TzRSU2dnTFJQZVFZYTQyeFdTSHh2Y0hiYm1KWmdibdIBeEFVX3lxTE0zQ1QzcGExX0x6R0dURU5xOFNVUG5kUk9kbEJCRWRFOXRneUNUeWNMLWZmcGFnM2lfT083YV92cElBT2xhMlYtNTZrQmZUTDhtUmxwSXZqQmVVVjJNd0stVUNPeS16d0JKbFpOS3M2Zk9iaDFRbm95Yg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "뉴시스",
+      "id": "a0038e0128",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주 연속 하락…강남3구 낙폭 줄고 전셋값 보합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jOHE2ZnpiWVA0bEZ2cWMtelJUck5jT0o5VjBmU0d6TmVKMUp1d3lFRUdHaC1ONW4ySlhiM1B5YkZiZDgtNnZMZHNHdGFnWFQ1aWZj0gFYQVVfeXFMUEtZTXFobWJ2QXlBTTNpSkRMY2VTLUhvYkZvTF9MTVkwVXdBblptekQ2UFJmUHdQaXFKbjFhUmRTTExiSnZrWWpPRlllYlZKNzFNck9zVDk5Rg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:49:00+09:00",
+      "press": "SBS Biz",
+      "id": "cbdc7b3a38",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 거래 지형 변화…노도강 강남3구 추월",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nVUFvbnZZcnRnRm5qSHBXRlh6Q2tuVzNoTjZoR2NQbmJXZ3BmdS1maHpmRnoya1BrVTlzd3l6RmFhZjJ2SUxZd3RxT0lnalVfajlDdDE4QlVDNV9fT1pJX25DYkx0TEdIZnRMbzF5MTbSAXRBVV95cUxPT2VFTUVrQ09lRlJRTXpveDdzcXhqeWFldXdRWlNPZXBwb1J0WjlMVGhSaGVFQmdvWHZpemVZYk5vMk5WSUNVVHBXekhRTVdibjNISVRPdGhKZ3dRSEdFVjNNdkl6RkhleDVYOWhZUzRJVGFJUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:03:57+09:00",
+      "press": "팩트인뉴스",
+      "id": "0eab572781",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…올해 8.55% 올랐지만 강남은 4.75%↓",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11TW1rd2M5REJNS0hRTWo4ZC1FQVZDTkp2WU52OWoySDBja2E0TGd3VzYxY2dIdTh3c0JYNGtBZ0UxY25qVVVPZ3d5R0prNS1WZ3pybERZVUpuNlk?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "뉴스1",
+      "id": "f53e3aba47",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "[2026 경제 결산 ⑤] 서울 아파트는 얼마나 올랐나…대한민국 부동산 시장의 두 얼굴",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjRDhMVVpZVGM2YVRrZ2xaeWY5QVpqd1RkYWFIZmtsQVN4RERmSGRFc3VZcUV1cHV3c2xKWlJUZGNHV1VSRE9RMFNWbk9qSjQzOUVJNU5YODZPcHFqcGdCWFBsNkVuQWp5djdXVA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:41:53+09:00",
+      "press": "https://www.climatepol.com/",
+      "id": "88b176787c",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…올해 8.55% 올랐지만 강남은 4.75% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tb09LVllnbHdNU0tDcFZhS0JqTFpRVHVmdElRX00xWjM0Y0xYYnkzV3BDUldJQW96NkwzTjgwT082Z3p4SmN5cU5vbw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:17:31+09:00",
+      "press": "뉴스1",
+      "id": "6e8043ec10",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "한 달 새 아파트값 상승지역 23곳 감소…서울 하락폭 확대, 전세는 여전히 강세",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZelQyblpmMEJzaUtsamE0QldzNDUxMkxCZVFtdXlnOWM3R2NIMVhiczY0VFRKVWJWaEFLczdjZ3paQjZxVGhuT3lKdFh0YXplTzdCUg?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:00:00+09:00",
+      "press": ":: 위즈경제 ::",
+      "id": "6bce59c83e",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주 연속 하락…전셋값도 98주 만에 상승 멈춰",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16amdaY1Y4dm9qbUVZOGdZVW5LbHdIRWRLWThlejVKUERJVEFPaGEwRXdhaURVT3l6emhhcFFjemtvTjFJQ2xSTnhqcVJmZVRjN0toSzd1YVlGMHNXOV8xYlNxUGFfYUJ2UjltV3lYcFNiQmc?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:24:24+09:00",
+      "press": "핀포인트뉴스",
+      "id": "035ecbe181",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락...올해 누적 8.55%↑",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JZTNfclZWQ1QtRHUtTzktNm5IT2VLeUtSRXJrVTlhRENXM0U0UVQ1Qzdnc2dDenVvbG1CY1R4bG1PRHZwM1ZMbE4xa3VrbURySFR1ZG5pUDNTdFJ2cnc?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:36:00+09:00",
+      "press": "YTN",
+      "id": "a470ce331a",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "강남 첫 재초환 폭탄…반포현대 조합원 1인당 2억1850만원",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GalVjQTRIQl9rRndwRDNNMERPZS1MVUcxc0UzLWtaV1JoTGd4bk0tdDFZcWNhMS01N0QwaHMtN19ZbFpYVkVaRXNOamJwLUhQWnVRV3NB?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:49:37+09:00",
+      "press": "중앙일보",
+      "id": "406edce782",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "반포현대 재초환 174.8억 최종 통보 … 강남 재건축 안갯 속으로",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQMGE2dFJlRHZ0SjlJREhUUTdvN3Y3YWhpU1hkSWRlSURJQUdjQ2tINFZGSlcydXZkdXRQdzBWLTBHX2IyR0N3U2V5OTdhNDI4RWhqY3g1WHp3RVd1YXl5NFkzMXBkS2JrbUdyOXo2anhiWEhENnp1aVk1Z9IBgAFBVV95cUxPTE9PR09ZNVY0aTBfY2JjbF9xWlBoZjVDQkU1U1JHMDVNVWZncEh4WVBHcktNMVAxbUpYeEtWeHJNLVhqek45R1RVTUlWMkhGVi0waENGY19ja3RNTkRqbzY1Y2FURVBVazA3TTFGenRmcXgzM1JqVEtjLUxpa1ViOA?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:18:09+09:00",
+      "press": "뉴데일리 경제",
+      "id": "42331cddd8",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "“기한은 미리 알리고, 놓친 신고는 챙기고” 강남구, 일시적 2주택 다시 살펴 30억 바로잡아",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ERDN6enpGWkZvWG92aXIxakUzMWhVVGEyZEtZdktjazdZemItaThXWXhDNDdvamRHUnVFT2c1NzVaUXRHRWFzeEktWWJPOENocU5oTHBvSUl6OV9QZnF4cEJrUHJXc2xj?oc=5",
+      "summary": "",
+      "published": "2026-12-30T10:54:06+09:00",
+      "press": "서울자치신문",
+      "id": "6aa1a34cb9",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "강남 재초환 첫 부과, 반포현대 2억1850만원…은마·잠실주공5는?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tSnhCbHg0bXpSdVpxUXNyQ0RnNmd3bE5aeTJQTzMxMmtrM0dQeE9vVmhfV0xmeUVKMzRleUc0VDloVWRkM19NNXgyT0FjOEU2b0R4TlpBR0lDWXZpemVYWUZkZng2TzMyM18yeTF6R0dfUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-30T20:48:17+09:00",
+      "press": "톱스타뉴스",
+      "id": "8df3d13e62",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "강남구 건물 조회 1위…아파트 관심은 헬리오시티",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tUnlDaGhVS0syVDBMb0JFRFpwTzduMk4zZEJaZTJlVEg2RXNuRFZ1b0ZqVEw4MkRhVzQ2a0U0RGJoYVlvcWpzaG9Ocw?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:08:00+09:00",
+      "press": "재경일보",
+      "id": "f598419535",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "압구정 현대아파트 공매 유찰, 새해 4일 51억대로 재입찰",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzTFhfMThkSklVUVRUZE5FYzRVRElOdkpQdTVjQXBwY1c2SHRfeTBFam9WTWFCVjU4NzRUbmxWM2FKMlozUVp4enpabw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T08:09:00+09:00",
+      "press": "재경일보",
+      "id": "8ba315c204",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "98주 오른 서울 전셋값 멈췄다… 강남북 온도차는 계속",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lNVZ3LWdReFRRbjNqLU8wamljQ09WbzRsRUNkbDVEcVU4X2kxZ012dGV6Z3FvbWV6ZC03eEFFb0t0R1o5QmgtcGw2bHhYVW8wRFR0Rm42M3ZnNTNn?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:10:08+09:00",
+      "press": "서플 뉴스",
+      "id": "06d067e8a1",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "반포현대 재초환 부담금 179억 통지…강남 첫 부과",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QekJXNHVoU1drR0R5NkVNU1VCUmZxTDlBREFGODE3TG1DXzBtUGJERGpucjZaUmU5VTRkSnlHMHlRS1VDT2hxbW9QWQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T23:00:54+09:00",
+      "press": "재경일보",
+      "id": "3fd6840929",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "강남 최고가 오피스텔 6.5%↓…은마상가 B동은 14.8% 껑충",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZWndrdTZlUU5Va3ZlVG15UjE1dGhoa3phUzc5ZjJ5WGxHZlhBNThjcnozazYtNWZPRmVHbEQxVTZnbEJJS0FRYnhFQWdjenVzdlk40gFTQVVfeXFMUFlad2t1NmVRTlVrdmVUbXlSMTV0aGhremFTNzlmMnlYbEdmWEE1OGNyejNrNi01Zk9GZUdsRDFVNmdsQklLQVFieEVBZ2N6dXN2WTg?oc=5",
+      "summary": "",
+      "published": "2026-12-31T18:01:25+09:00",
+      "press": "서울경제",
+      "id": "7bbece8cc1",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주 연속 하락…마포 낙폭 2배 확대",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jd3l2OHMwOVB1Wm1ZZVg4MS1RMEFseVhsa1dXNEg5a2hJb09iU1BWYlQzOElldkc0bmViWWpLaDNNT1luMzMyVUV1UQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T08:07:00+09:00",
+      "press": "재경일보",
+      "id": "4d112de7dc",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "압구정 현대 34억9500만원 급매 호가…실거래는 아니었다",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NQWc1dHJBazZIVXJDQVhEY0xkQkk4VVI4ZGtGN2EtdGNMYzczajlNNzV1WEtaSDZkRldMeUxfb1ZQZUptak9KQVVBVQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T20:19:22+09:00",
+      "press": "재경일보",
+      "id": "864af51a05",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "\"헬멧 벗고 신분증 맡겨라\"…'천룡인 아파트' 전국 263곳, 절반이 강남·서초",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ueHVERnBtdWQxd1Y4cW1yS0JtNUw0U1JURWQwbklGWW9OMk56cDJEU3BCdUtMRDk0UXM0NG9IVnlaaG45bEJ3RnVjV0s4eF9xTGc?oc=5",
+      "summary": "",
+      "published": "2026-12-30T12:03:21+09:00",
+      "press": "노컷뉴스",
+      "id": "4c2c9b8df3",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 값 5주 연속 하락…강남 3구 약세 이어져",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qR1RIa2hjeDA3OVFudXJQcFU3dGh3Yk91Z00zRGZfVHpZTHB1X2JCMlhuTWlYalpvREU0Qkt2d0dYNWdyaVVCeW5kOUs1Y2dhTy1RLUdQTWxDelJpcXFJVXJXdW1fVzVKU3c?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "중기이코노미",
+      "id": "107a2fd275",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…전세도 98주 만에 상승 멈춰",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RWE1MNEhmLW5GZkVPbmY0c2JZVWp6YUtEMHVTMU93SVlGTk9PdEhHZ1UxaGYtenJqNjFwcGdhUEhQUTdtS0QyY0YyOWhDWUdGQVA0cEsyN1p0QQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:18:51+09:00",
+      "press": "한국경제",
+      "id": "9ea7501d00",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "38억 매물이 공매선 57억…압구정현대, 아무도 입찰 안 했다 [부동산360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQnItVEV1ZDM0VEN6QVk3c0NqaUg0RXlZSHJYS1dBMDhQM1cxaUE2T2gzQ1lCUHgwUUtjZkl6cXNkQVFURXYtejBwRF83dXphNmFpcG5R?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:30:05+09:00",
+      "press": "헤럴드경제",
+      "id": "faaf035d4d",
+      "source_id": "gn-gangnam-apt",
+      "kind": "news"
+    },
+    {
+      "title": "2027년 부동산 정책은?",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNW1qY2xGeG50dFpmVjlrZFZiZlpmZHBQLUpEbW9OMFRXbWNfYWtoRTlWSzJBSDF1N1pNYzBRb1M5S2VPNmpwQXFDMXYzWkNuVFRDU1BCRkpQWDTSAWBBVV95cUxNRmlwb3lSa2xBcS1IQy1zR3l6VG1fVWFST1lIdE96NzhuV2laWTIwdHlsR09Ia1pZVlNncHJsNGMxMzJCSnRJYTZIbUYzODhIalhKLUlOOElMeFU3cExrN1I?oc=5",
+      "summary": "",
+      "published": "2027-01-01T14:39:31+09:00",
+      "press": "연합뉴스",
+      "id": "5da9b032b6",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hS1dQVVNxUFJRTXplRjZvQTl5LWFXUU5zVXl6UlVJWDB2dnI2RlF6WGI5Q3EtRkpCS3RpMzFJa3JZYzRVX3BFM1RxbGVSell2blVsSWhPNWtFQQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T18:08:18+09:00",
+      "press": "한국경제",
+      "id": "2fddf49e6c",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "[HERALD FOCUS｜2027 부동산 ②] 서울과 지방, 하나의 부동산정책으로 대응할 수 있는가",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fWm5VR3pqdzFybnI1TGFIN3FwYlZEeG01dm9VWUtZTlljSDd3SHpjZGhqQzUxUU03QWR1RzhtaWw5djJIUHBEMXctbW0xLVJHUmV3OEZmVktRcXZmUzcxUG5NdzRpM1FtSUdpWNIBcEFVX3lxTE1wM3owR3NKSWlKZWNSRnJ1M2V0UGJHSFVmYkloRTdlbWVkZkpFX2gzSExRWjJDMG56Z195alZwZjVibXMtN0MzUVRKcTlkTE1Nbm0zM0YwYUhKWmx2ZVRJeklaVkk1a1hyUnFudGlRSzI?oc=5",
+      "summary": "",
+      "published": "2026-12-31T07:00:00+09:00",
+      "press": "한국도시환경헤럴드",
+      "id": "a5a547935b",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "2년 만에 꺾인 서울 집값‥올해(2027)는 내 집 마련 쉬워지나?",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QdDBhSkhoMlRPbXhxTktFN01FdHlqMkhVNm9aNWhKX0x3OE5leUdlWFo5UzA3N3FhcERvUXNRdHE1NkRqZHFZak5kV3lCRU5ackRhbmQtVG9kSzl0NnVXMkJCeVA5bThtTTBkaUJULUJYTXY0LTZhRk9n0gF6QVVfeXFMTW9RdDJZMXl2V2dTRjVGQnYxWEtCaVFJalpHVHVXTWdpN2hzbjI0VmRSU1dWOHZXVGNnc0FVRGNDZ0FsUTNlZUNyckpEWkg4S2JuQTY5aF9yQk5wb1R4WjBJVnR4WldYLXdKZ29LR0dyNDJqbWNNSnBDakE?oc=5",
+      "summary": "",
+      "published": "2027-01-01T20:27:32+09:00",
+      "press": "MBC 뉴스",
+      "id": "2309b63753",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "같은 1주택자도 세금·대출 갈린다…새해 부동산 정책 ‘실거주’ 방점",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KTEVBbXRPVXdDTWdYTk9GQnhEcHJaLUJrcWNqV05IempObXdSNFlhMGh0S0hPeEhEYWRuY0pON0RNTWV4M09GOHNJUUlYeEJYWHFEZnhxYnpEeGtVVGUzMk5uOHV5ZTZUcmdN0gFvQVVfeXFMTkxvQTF6N2hSbjhaNVUza2dLY2M5V3hac25VZ3FoZnNXVzZ3UXhnTU4yNXJxWnFWUFluOVZEdmlydDF3aUlYbWJYYjRHSkhEU3dwaEg2T3NrLWVSTERYMlZyb0VyQzJOdnRxbXJIamRZ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T09:30:00+09:00",
+      "press": "한스경제",
+      "id": "a53975c722",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "내리는 서울 집값, 불안한 전세…2027년 부동산은? [부동산 정책 브리핑:복테크] 알파경제 tv",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBESExtNWNzOUVUU0VXRnY0M3pyX2FWbXN3SWNhWTRxdjRZMVVTYjV0QUJodXNOS3hUTUJTVlZMMHJwclc1R1Vsb3F3M2FENmszaE13MWh5Vmc0UFN1Qm9xVUxPYzVoSldRZEk4Ujln?oc=5",
+      "summary": "",
+      "published": "2026-12-31T18:16:52+09:00",
+      "press": "알파경제",
+      "id": "e772f01472",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "\"박원순 시절 43만가구 공급기회 상실\"… 서울시, '주택공급 20년' 백서 발간",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52ME5OdEFJdHpzOVltSWFnWFllN3FPQ2ZhSGpSSGlSNU5QV1BEUms1VFVRdU0yUUtsMWxPRzVBS0MyVGJ6MWRiWjJVTTNCMHN6OUVGZ05JcmpYbkNycnIxVEM3Mjh0UjZvd2fSAW9BVV95cUxNZUtiSDNKelJyekpZSXRkOXUxYUt2bTBFS1hqZHA3My1XcWJpNWk1ejRQOC1fX1JBSGgtLXhmVmRQOWlVaFJXcGw5RWJXU3Y1aTZvUlYtVzJoSEJVSDZGWGgydTJNVU4wSkNXeVk1dHc?oc=5",
+      "summary": "",
+      "published": "2027-01-01T15:16:15+09:00",
+      "press": "머니투데이",
+      "id": "cb59d06495",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 꺾이기 시작했는데…전문가가 콕 짚은 '반등 시점'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9saHdiQVJFRXpYU3NZZFNGdHlXYkZidE5zb2dlaFZPaUtHQldBdGVlLWlZMTJJUUhSZDZrQWtVWU5jeXZqRlkyVnZNTHBKNHhsYks4REFzRTVZQQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:22:10+09:00",
+      "press": "한국경제",
+      "id": "60e4e9113c",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 5주째↓…전세가 상승 멈춰",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95M2hhU0RwUEdDckxmZ05Ic3EzQkdSTTg1bEhZQWZjbjUtTFVjMFdnN1BVVEswQUxocnhwSUEwdHFEVWhNZjhlLUh1QmVraTR0UmR1Q2E1ckJDZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T16:16:54+09:00",
+      "press": "한국경제",
+      "id": "fe11c3c03b",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울시 “전월세 안정, 끊임없는 공급이 답”…4대 대책 가동, 정부정책 전환 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJUGstdml4YktkYi1rbHpqaVlETzZ4ektVWTFoYUtidUd3cmgzcXAzMjRWMTYySFNRdHFNRWw2aHlpTnl4ZDdFT3JBMGk5dW1Mb01TNVhibm81OWcweWR0RGhKVkUxZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T20:54:29+09:00",
+      "press": "부동산신문",
+      "id": "1448e59b6a",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "내 집 마련 적기…\"빠를수록 좋다\" \"하반기\" 팽팽",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpRGphNmlPSFFnT0M5TjcwVVhsT29LTDhhMzZPYnhzb2gyUUUtQ0tpUTVrMkxfZ1Iya3JySFlPaXF5WkVpbXMwMFpVTmhwbTlDWGVmbk1rc2tjUQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T18:08:04+09:00",
+      "press": "한국경제",
+      "id": "0e86eefc65",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "“공급 중단의 시행착오 반복 않겠다”⋯서울시, 주택정책 20년 결산",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYV1RSR0ZMeEROZHVYRmVJNUtjV0htbDM1aVhqNE9FSHliX3phNmRnWXV2cGpiSkJ5bmpOSzVvdjFaaHBSZDYwcElUR2pOSWtCaUY2cQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:00:00+09:00",
+      "press": "이투데이",
+      "id": "1ce1a41e61",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "올해 반포·노량진·백사마을 잇단 분양…서울 공급 52% 늘어난다",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12MUZ5WklhZkYxY3RDNWRvdmI4V3NYRExzeFFfazNUc3dxbTBkb2NFVldDMjNfdWZpVXVTVEdjRGo4NVRsWEtWVE11T0ZLYnJvY3FlQTFPLUFlbFNt?oc=5",
+      "summary": "",
+      "published": "2027-01-01T06:00:00+09:00",
+      "press": "뉴스핌",
+      "id": "c7f863fa62",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "새해 서울 집값 강보합 무게…전월세는 ‘3% 이상 상승’ 81%",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tNVJkbWh6Z3UyYWdUWV96UXFWM1VJZlNOdW9FUG1lWU5md21CLXgtZ0tjNXdibERoaEtZMGlFT241b2pXbnNTb3NrRDhPenJhNmfSAVNBVV95cUxQaXRRY1FfTVVkNVhNSkc0T1gwNHVST0M1amNmYUJDbGVXb3dacHR4UXNxaGJ4THF3U0dIc2xRZHFsaUhza1FkMXVfYUFTNl8tUzU4VQ?oc=5",
+      "summary": "",
+      "published": "2026-12-30T17:56:01+09:00",
+      "press": "서울경제",
+      "id": "ba42aa9de4",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울시, 주택공급 20년 평가…“정비구역 해제로 43만가구 공급 기회 놓쳐”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZ1ZndE9WcTFOZ2ltSWtMZXJ2d21qSGJRNkdRQkZqRnNkTTFqbGJVVmR2SjVIYXhMSGEzVkNXX0dCcFVxaGtCRDhzVVIwbFZFN2NVbmdmZUk5dw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:19:00+09:00",
+      "press": "브릿지경제",
+      "id": "c2b3b5eadd",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…낙폭은 축소, 강남권 하락률 완만해져",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15RV94U2h1WENGbG82ZDNCVzd2RkFtXzI4T2NjQWFWLTNQYWRUeTltZzhwNHlHOFhTU2h4cmpqS2lGVFlrOFFVQjFrcXl1eVlER0t3MnRFZEtJTHhqbnpfSE5vSU1LTkRXclBsWTVXRmZWd3PSAXdBVV95cUxOVFl6eUtYeFdOdTd1TXdjeDZsY01rQ3RiNHZ0c2VmckxPOWtZU21BU1BMUkU1ZV9fM2QtUF9GZWw1MHlYRzRnR2VPXzJxd1Z4MkFfTzVPcVlqd215ZG4tclZNSEdheUJJRVhOLXIxUWVOM3pXNmRBMA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:00:00+09:00",
+      "press": "스트레이트뉴스",
+      "id": "11b3a0f1a8",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "[아유경제_부동산] 서울시, ‘주택공급 20년 백서’ 발간… 청와대ㆍ국토부에 전달",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1X3p3bWVLOU5Rc1dCWlAxMzBEbzl5ZDFaUTR4RXdSWmdvX3Jaa2F5OWk4aWp0VEhlLTU2cDB1MUxzNThzRVdXZUt2UVdIejllYkd2NUdpZkEtdV9VbkdMczJQeThuRllVMHRV?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:26:18+09:00",
+      "press": "아유경제",
+      "id": "03970ad388",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "\"누구는 10억 벌었다는데\"…벼락거지 된 집주인 '눈물' [아파트 계급사회 上]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SWE5RNEE2VHFUQ3lvQ3VCMWgtZjI3WlcxaVlyNDZua3JvQWpMbDlHLWRFUjAxVjg4aEVCV0hFQWRiejJMV0g1TnFwb2RIVDJDM1VqZ2hITFdXZw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T10:00:01+09:00",
+      "press": "한국경제",
+      "id": "32cca46994",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "한동훈 “‘롤러코스피’와 ‘부동산 패닉’…李정부 1년 반에 국민 벌써 지쳐”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TeW4wYUdHeElIQWkzWXVka1dOSVZnTUxXeWFzSlVFNjBpd0VFcEVLbzJIU3Z5UzdWU3N6bUFnZTFZbWFGTDJBdW9MYmdkR3c2YVFySnlCa1ExZEdiRUowVS1ldmtnemxpbE1xcTlTONIBc0FVX3lxTE1KbzR6T1cycVZKdFpNV0RQeTk5aUpRam1udmtvS1Vpbi1qOFloWEhKeUYzMFh6di1BOXFsdURTU0xpQU1ONU1GNDl3TW5pY0Q4b2hsVHRzdWtnaS1Dd2hCQmNFeS1hQVVHd21TQy1pQXlkYUk?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:15:32+09:00",
+      "press": "시사저널",
+      "id": "c66df7e868",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "대출 규제에 '6억 이하' 아파트로 몰린다더니…'놀라운 결과'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MjJBT1BWYzcxdkNsSDYtMERzWV9Ob3NIaDNMbUR4YmY1dlZUTHFuRXZrNmNJakswRTAxMWgtR253R0dJc3Rfa1JhRG1IREN0ZFNEeVdIYWZSQQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:31:51+09:00",
+      "press": "한국경제",
+      "id": "aa5d3c28af",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "'비싼 집은 못 사요'…서울서 나홀로 거래 늘어난 아파트",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16enJvZHNDeXRUdjUyRHVzNkNwODhGb19fQkNaVkREai11VUNZenZZZjJsd3dNY0gzMkwyZmh1OFpmR1hreVNVakk2NzZtRmxnTktKSGd0czBTZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:40:22+09:00",
+      "press": "한국경제",
+      "id": "581aed60d5",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "정부는 규제 '그대로', 전문가는 \"풀어야\"…대출 완화 예상 '0명'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fN1IxSlV6Wk5NV2NqbjJTblc2WG5zSVU5T254aTlzUFZVTG4zeU9nWHBuX0JwSXdzQkp3eTJaYjVRLUZxcDdfSGRyU181LXpGeXA2YnVnb2xULWs?oc=5",
+      "summary": "",
+      "published": "2026-12-31T05:30:00+09:00",
+      "press": "뉴스1",
+      "id": "619d3dbbff",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NV2h2bUhMMmVLU004QjRHMzIxem9FRGpSUFJxeHdGNlhpVjh2QjFadkpSY2o4WkhpSFRCVVJFZ242c1UzUmdSQWhQTV9sZWYzdW9zcU1MX1c?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:54:28+09:00",
+      "press": "매일경제",
+      "id": "46ff298734",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울 청년 월세·신혼부부 이자지원 이어간다…오세훈 시장 '새로운 전성기' 선언",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBELWVUX0tBRzZ3T3FnQmFzS1N2Z3d2OVp0QlZnYkpQWXV0eGtuUzBxWUlta0VPV1MwSDNzMEFuQlBPc0tlWU8xWFpJVnhzeGl1UmFNUl9lOUFTOHV2NUFKT2ljenRxc2dxNmlmQzU5UkdiQQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T15:45:02+09:00",
+      "press": "https://www.newscenterkorea.com/",
+      "id": "8213fb5fb0",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울시, 주택공급 정책 20년 백서 발간…청와대·국토부 전달",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RalJla0U0b2RwYTBvWGprWEc0aUdBTUh4ZWl4SWVyb3N2eHdKUmJCclhNNGJBYmZ6V29FZ0I1WkVnaFZJdVNmMk1IeXFYb3piRi1xTjBDZkhFQdIBVEFVX3lxTE8zenFwUC1NVzBBRjRCSHVmc0JDME9USTByODF4dVlmY0NBYm5TcmptWE9WVUt0LXZpRmtlVjlqYUwzb2thNjRuUkplRVJsX3pTdXdwRQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:00:01+09:00",
+      "press": "더팩트",
+      "id": "c1e4e6ef67",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울시장 5선, 여의도에선 초선 오세훈…대권 길목 새해 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpMUgtX1BVMnVzMy02MFZmWFhhNG50R0h3clN3NnNWTDhLN2JMeTgyOEFKYjVlbnY0MTRKbGUtLUpCYXRUSHNjNzJiVnZ6c2VSemRJcEl6SjRndWlCNW5xb3hjNA?oc=5",
+      "summary": "",
+      "published": "2027-01-02T09:26:00+09:00",
+      "press": "한겨레",
+      "id": "cf738dcab1",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "[아유경제_부동산] 서울시, 노후주택 집수리 최대 1200만 원 지원… ‘온동네’ 겨울호 발간",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xS0JkVHYyNmZ3TkE4czgzZ1lKMVJjeUdhaG8tZmZVTlZQYlVsRHR1WjVhRWUtaXB4aTN1SG90WkIxSUpGVzNDUS1PcWdWWGV3dXlyaTdibXlyVl8wb21LV3A5VTJ2d0RtUzI4?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:28:03+09:00",
+      "press": "아유경제",
+      "id": "c514d71a67",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울시, 백서로 박원순 비판…오세훈, 신년사로 이재명 정부에 ‘화살’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IQlVza2VXTV9NMTBMRTloX2x1Yjl1SmZPNEFDX0lhWGx2dUF3UEVGV05mNENFNVhtYVNPTkZ0M0xVclNtNFJVWUxqMzNEZjE2OENxYUszUmlGSkdtY0xmQjVQdw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:14:00+09:00",
+      "press": "한겨레",
+      "id": "fa3c9cda45",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "[2027 부동산 리포트]⑥ 집값 하락 언제까지…내년 3분기 매수 타이밍 주목",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80czBCWm51aldSSUxEOVNrX3NZTnRyZW5qSFVCeV9jUzkwRmtIa3ZEYUh6VE5kTHBtQU9oRUF3VktjSFJuTGpHeGsxeHpTQlNhUFdPUE5uMVhPNXJV?oc=5",
+      "summary": "",
+      "published": "2026-12-31T06:00:00+09:00",
+      "press": "뉴스핌",
+      "id": "a187935a56",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "'북서울 하늘채 시그니프' 1242가구",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTUhXdnZCcm5scThrMVdRcG93U2NPU0puaHlVMW1YUUxZbV96YUxLbjR0aWM4RUNhSHdQSlF6TUNRdjBGbkhPZmc4WVZMMEFLN2lhMkQ2Sm1SUQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T17:09:41+09:00",
+      "press": "한국경제",
+      "id": "702a832e4c",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "오세훈 새해 화두는 ‘장풍파랑’",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WVWZacGlXT3VMblpkYUFDRGM2UEtMS2Y1d1dHZ2NQSlJiYi04TDVvVUtka2lTeG54MEpMckJQaVdjczRwcHlySk00NHo2Y1Yt?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:09:26+09:00",
+      "press": "문화일보",
+      "id": "56a051e425",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "강남권 첫 재초환 고지서…서울 재건축 4.4조 부담 예고",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTXdzeVNGMEJDRGdrRVJuUFBDcmQwd3BQQ2RfMWhFWjNRSUQyaHB3NTh5dFZGWDhRTVdHTEIzWTBxd2pieG1kSTBlazJic2ppUlJvR08wQjlTbldfRDZObEtReTF6WGFJTnh5U9IBcEFVX3lxTFBMNlJKVThIY3JHVHJRUTBpTl9KVmpiSTJfdEhsTmJXQ1FSRll5VWJiSnF6YXBPTWJrUHladDZubVBQRndvb2Q2LWhTS2ExcnplRXhQX0hPa09ZRUNqMkRGZWZacnAwT0dHNl9RRlJnUFE?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:50:32+09:00",
+      "press": "엠에스투데이",
+      "id": "06636c67be",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "전셋값 멈췄지만 주거비 부담 여전하다[손바닥부동산]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzVncDJUekoyTktuYlhrOEljYUQ2N0NXX0lzVmMxUUEyOXhrWUxzWXVEem9UM2FWLXBzb1prRFRLSlZjSDlnejdnUmtxVGw2bmE2cGdxNHROTEgxYUJNMjd5bG12VE03cFotS3A4a1N0ajVBTi03N2RDZ0dHQ01uVg?oc=5",
+      "summary": "",
+      "published": "2027-01-02T07:00:04+09:00",
+      "press": "이데일리",
+      "id": "05e9a79c58",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "한동훈 \"李정부 1년 반 만에 국민·경제 벌써 지쳐\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmtWWDdRUDRYODY0QVN6dTBoQlhkT3NoSWNyd29PSURteVJMVno5YTNvS1FjQ2JMbDhCU1lxMHAyRC1ITFVUdGtMaEVsbDJqX19tQXFyNlhjYl9Wb2xvYnVxSUxjQV9oVlE5dTFoQ3ZmU1JYaEt2QW5adjk4cGhsTw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:34:17+09:00",
+      "press": "이데일리",
+      "id": "9c28898371",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "오세훈 “주거 부담 키우는 규제, 개선 요구”…신년사서 정부 정책 비판",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oZUhOWklOZ0ZIVUF5UHdoWmZOSHA4aDJvN2N5bW9KV1IwS3JKQ2dXeHVfZWUyZk1vaVJINkkyaWl1RTF2dUdqcEpiZU1LMkhJWWxkS1ZJRnBtZnhBTndOT21EZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:45:00+09:00",
+      "press": "한겨레",
+      "id": "fca0a1c897",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "[이슈] 서울 전셋값 11년 만에 최대 상승률…공공기관 지방이전 변수",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zbDJEQmx0NUdDd3g2N3BYLXYzRlBrTDdTNEdxN1dQelowNElMaV9wdGxiZkFtVlZMOFMxZjg5Y255RzZGNkZqU1FIdUZoeVBRSkR3MGhvYjNjRk5MSVpIM3ZBSE9wMHF0aDFCMHYzcw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T18:22:58+09:00",
+      "press": "시사포커스",
+      "id": "5b82ebd4c6",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "혼자 살 집 구하기 더 어려워졌다…2026년 부동산 시장 5대 이슈",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMnhBUzA2cXIxNFZfX2dyMjU5djFVRXUxN3VkLTk5T3o3RnktZTRtY3c1WURpZ2V0Y2NLV1J5cFhnOFhkcjVtMlZhOV95aG5ONUI3ek84cHQxZjBUZ09VOFFCMWxSc19l?oc=5",
+      "summary": "",
+      "published": "2026-12-31T23:05:08+09:00",
+      "press": "데일리팝",
+      "id": "7f6ba5f3c6",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "4마리 1000원은 아직 있다 … 2027년 서울 붕어빵 찾는 법",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBWVA1eVpDWDlXeHVFZ294U3lTS1djR2NkWkxqdzNmTlpGb1c5ZDliUndDTjh2MFFKYVB5dFhETkZrOWZYTFNZSTlUZWo3MWZ0T0Y4bTJB?oc=5",
+      "summary": "",
+      "published": "2027-01-02T05:55:00+09:00",
+      "press": "매일경제",
+      "id": "13806f1ba6",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "'30억 시세차익' 반포 디에이치 124 , 내달 5일 1순위 청약",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSYmpZeDg5MFZ0aXFNdm9wQ290NC04dnY5c0FEb2xPWkVycnk5QWxHcC1CQnI4czdvdkZQVk11b2Z6ODA0ZHI1SkNfMkpnVHFkbEhQZTFEcDg5Zw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:55:48+09:00",
+      "press": "한국경제",
+      "id": "58b22a2612",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "“도시재생 등에 1조 쓰고 43만호 공급 기회 잃어”…서울시가 청와대에 전한 ‘20년 평가’ [부동산360]",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93ajBmS1Y1dnZaOEJ3WXVpbHVXQ2N6VzRXbU1jeUs4QUc1NnY2U2FhUm1xQ2RlUUQxeWlGNlRpR01DU1I3M1VXbVFmSEpZeGJqSXozeldn?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:00:00+09:00",
+      "press": "헤럴드경제",
+      "id": "045d74241f",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울 노후 공공임대 3만3000가구⋯하계5단지 재정비 첫 삽 [종합]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42WWRsTFM4ZWVOWkVIc3otLW9mTDhiNUM1VjFBYTlOMEoxaVlwc3hjSlF1YmRVWkhkVkdpdDZxcTFzMXZWV1lpZUplbXp6QTMwcmhhMA?oc=5",
+      "summary": "",
+      "published": "2026-12-30T15:22:00+09:00",
+      "press": "이투데이",
+      "id": "46f21c8ffc",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "이 대통령, 부동산 자금 쏠림 차단…중기 금융 확대",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtN0J4R0ZsdWN4QjBLWGZ2bFViSW1sRFlDTUxWQ2JtVlZfZHZCT0RMUjRRcTBXZXNiOGt1cmFXM0htakxraFhLUHNCUTBjaHM0OGlCdkltNDBWTDNaMjlLU2I0WUdsVFFsQV9ZSg?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:52:14+09:00",
+      "press": "스페셜경제",
+      "id": "3692d0f132",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "\"3주차 신혼부부, 전북·부산으로 갈라져\"... 한은 등 6개 노조, 눈발 속 외침",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kdVBJRjRIX0poc1NleU1fdTZPaXdsUkwybWVFUnBRRGhDT2hHd0tFdFdQNzFtaTRHTENZenMzVndKRE92X2ZzNnRORXlWeGtoSm1xTmtycmFkd1BUMS1JejgtazVWUTE1OE96TU5jeWotRHU5YVlF0gF0QVVfeXFMUEtlUWtUQk5kc1RVWnJTNC03ZU92Z2JrMnBfcDJqRXZZSHlONFBqODQ4VGhIaHk0OGhLMUdUZHhKeUtWempVSzdyalVDTEYwZWRPZ3ByVDcwOTNhT2tuT1NSaFY3Sk1IamVrQk9rcTdwVXNFUE4?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:24:00+09:00",
+      "press": "OhmyNews",
+      "id": "1cdcdb8d5b",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 분양가 138% 급등, 같은 기간 월급 상승률의 4.2배",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yUEgwLWVjaHNQMDNjdmt6LWJEZHUzbEljSUFzWWxGNXFJUkJFVXJsSVpzdGYtR1R5cXo2OTU4THYxdDdOcTMxcW52dWJpd3I4bHpUakVET2tqRzJQbzJmTU1JLUxkV19xWnJB?oc=5",
+      "summary": "",
+      "published": "2026-12-31T20:52:00+09:00",
+      "press": "Dosya Haber",
+      "id": "1c765d0418",
+      "source_id": "gn-policy",
+      "kind": "news"
+    },
+    {
+      "title": "\"올해 서울 집값 내린다\"",
+      "link": "https://www.hankyung.com/article/2027010152621",
+      "summary": "",
+      "published": "2027-01-01T17:37:18+09:00",
+      "press": "한국경제 부동산",
+      "id": "4d847b7565",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "국평이라더니 씨가 말랐다…새 아파트 기다리던 사람들 '한숨'",
+      "link": "https://www.hankyung.com/article/2027010151701",
+      "summary": "",
+      "published": "2027-01-01T17:11:20+09:00",
+      "press": "한국경제 부동산",
+      "id": "ee4a45a41d",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "전농8구역, 18년 만에 시행인가…최고 35층 1728가구로 탈바꿈",
+      "link": "https://www.hankyung.com/article/2027010151711",
+      "summary": "",
+      "published": "2027-01-01T17:10:49+09:00",
+      "press": "한국경제 부동산",
+      "id": "ff9588e85e",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "건설사 로비에 웬 자작나무?…KCC건설의 색다른 실험",
+      "link": "https://www.hankyung.com/article/2027010151731",
+      "summary": "",
+      "published": "2027-01-01T17:10:29+09:00",
+      "press": "한국경제 부동산",
+      "id": "f902067126",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진\"",
+      "link": "https://www.hankyung.com/article/202701014858i",
+      "summary": "",
+      "published": "2027-01-01T10:46:57+09:00",
+      "press": "한국경제 부동산",
+      "id": "b0ebbad54f",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "1년 새 900억 넘게 뛰었다…전국서 가장 비싼 오피스텔은",
+      "link": "https://www.hankyung.com/article/2026123139821",
+      "summary": "",
+      "published": "2026-12-31T16:46:54+09:00",
+      "press": "한국경제 부동산",
+      "id": "d9b5686526",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "3기 신도시 계양서 첫 입주…교육·교통 인프라는 미비",
+      "link": "https://www.hankyung.com/article/2026123138601",
+      "summary": "",
+      "published": "2026-12-31T16:17:43+09:00",
+      "press": "한국경제 부동산",
+      "id": "68f96b07da",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "대장홍대선 계양역 연장…입주민 불편은 불가피",
+      "link": "https://www.hankyung.com/article/2026123138571",
+      "summary": "",
+      "published": "2026-12-31T16:17:08+09:00",
+      "press": "한국경제 부동산",
+      "id": "5c200a1ad5",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "지방 미분양 5.2만가구…1년8개월來 최대",
+      "link": "https://www.hankyung.com/article/2026123138551",
+      "summary": "",
+      "published": "2026-12-31T16:16:39+09:00",
+      "press": "한국경제 부동산",
+      "id": "23ce50b98a",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "용산역 옆에 1400가구 짓는다더니…'4년이나 더?' 한숨",
+      "link": "https://www.hankyung.com/article/2026123138541",
+      "summary": "",
+      "published": "2026-12-31T16:16:01+09:00",
+      "press": "한국경제 부동산",
+      "id": "bd912e1da2",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "분양가 25%만 내고 입주…고양창릉 지분형 284가구",
+      "link": "https://www.hankyung.com/article/2026123138561",
+      "summary": "",
+      "published": "2026-12-31T16:15:30+09:00",
+      "press": "한국경제 부동산",
+      "id": "cbe37d0697",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "\"호텔·데이터센터 시장 수요 늘고 오피스는 공실 우려…자산별 경쟁력 따져야\"",
+      "link": "https://www.hankyung.com/article/2026123127991",
+      "summary": "",
+      "published": "2026-12-31T15:21:50+09:00",
+      "press": "한국경제 부동산",
+      "id": "a5af165f80",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "SB건설 'SBarch 공법', 34번째 한강교량 '팔당~창우대교' 적용…특정공법 심의 첫 사례",
+      "link": "https://www.hankyung.com/article/202612313674i",
+      "summary": "",
+      "published": "2026-12-31T15:00:44+09:00",
+      "press": "한국경제 부동산",
+      "id": "8699ca6fc7",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "대출 없이 부동산 재산만 1500억…'쇼핑몰 신화' 주인공 근황 [집코노미-핫!부동산]",
+      "link": "https://www.hankyung.com/article/202612313377H",
+      "summary": "",
+      "published": "2026-12-31T13:53:41+09:00",
+      "press": "한국경제 부동산",
+      "id": "3bd8e29bda",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "대장홍대선, 계양역까지 뚫린다지만…재원·인허가 등 '개통 시차' 과제",
+      "link": "https://www.hankyung.com/article/202612313470i",
+      "summary": "",
+      "published": "2026-12-31T13:35:04+09:00",
+      "press": "한국경제 부동산",
+      "id": "3083a6f109",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "맘대로 방 구조 꾸미고·AI가 냉방 켠다…미래의 아파트 [내일의집下]",
+      "link": "https://www.hankyung.com/article/2026122977286",
+      "summary": "",
+      "published": "2026-12-31T10:30:03+09:00",
+      "press": "한국경제 부동산",
+      "id": "b1a141b6db",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "1인 자영업자도 육아수당 150만원…내년에 달라지는 것들",
+      "link": "https://www.hankyung.com/article/2026123130127",
+      "summary": "",
+      "published": "2026-12-31T10:21:23+09:00",
+      "press": "한국경제 부동산",
+      "id": "8a54c476bf",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "\"피라미드에 로봇개가\"…장항준이 연출한 이 아파트 광고",
+      "link": "https://www.hankyung.com/article/2026123130086",
+      "summary": "",
+      "published": "2026-12-31T10:12:39+09:00",
+      "press": "한국경제 부동산",
+      "id": "add64b2855",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "첫차 타고 출근해도, 만 13~18세도…모두의카드 혜택 넓어진다",
+      "link": "https://www.hankyung.com/article/202612312705i",
+      "summary": "",
+      "published": "2026-12-31T10:10:05+09:00",
+      "press": "한국경제 부동산",
+      "id": "de596825c1",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "아파트 다 짓고도 '텅텅'…'악성 미분양' 2300가구 쌓인 곳",
+      "link": "https://www.hankyung.com/article/202612312765i",
+      "summary": "",
+      "published": "2026-12-31T09:13:09+09:00",
+      "press": "한국경제 부동산",
+      "id": "dd21aff040",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "서초 반포현대 재건축 부담금 175억 확정",
+      "link": "https://www.hankyung.com/article/2026123021011",
+      "summary": "",
+      "published": "2026-12-30T19:38:32+09:00",
+      "press": "한국경제 부동산",
+      "id": "7ceb556ed6",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "LH, 민간 매각 대신 '직접시행'으로 성과냈다…올해 목표치 134% 달성",
+      "link": "https://www.hankyung.com/article/202612301198i",
+      "summary": "",
+      "published": "2026-12-30T17:32:02+09:00",
+      "press": "한국경제 부동산",
+      "id": "a2de0b1b78",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집",
+      "link": "https://www.hankyung.com/article/202612309963i",
+      "summary": "",
+      "published": "2026-12-30T17:30:03+09:00",
+      "press": "한국경제 부동산",
+      "id": "998ce85368",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "국내 첫 영구임대 하계5단지...49층 1336가구로",
+      "link": "https://www.hankyung.com/article/202612301224i",
+      "summary": "",
+      "published": "2026-12-30T17:25:06+09:00",
+      "press": "한국경제 부동산",
+      "id": "ba1aa3269b",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "'세계유산 문턱' 넘은 태릉CC, 2029년 첫 삽",
+      "link": "https://www.hankyung.com/article/2026123017471",
+      "summary": "",
+      "published": "2026-12-30T17:18:33+09:00",
+      "press": "한국경제 부동산",
+      "id": "0cd6a39a80",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "송파 1위→23위, 성북 19위→1위…1년 만에 뒤집힌 서울 집값 순위",
+      "link": "https://www.hankyung.com/article/2026123017501",
+      "summary": "",
+      "published": "2026-12-30T17:17:41+09:00",
+      "press": "한국경제 부동산",
+      "id": "387a49fd4a",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "호남에 첫 래미안…삼성물산, 30년 만에 광주 입성",
+      "link": "https://www.hankyung.com/article/2026123017531",
+      "summary": "",
+      "published": "2026-12-30T17:17:03+09:00",
+      "press": "한국경제 부동산",
+      "id": "ff2fd1691f",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "첫 영구임대 하계5, 49층 1336가구로",
+      "link": "https://www.hankyung.com/article/2026123017511",
+      "summary": "",
+      "published": "2026-12-30T17:16:05+09:00",
+      "press": "한국경제 부동산",
+      "id": "0f2a4948a8",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "나이·소득 안 본다…든든전세주택 900가구 모집",
+      "link": "https://www.hankyung.com/article/2026123017541",
+      "summary": "",
+      "published": "2026-12-30T17:15:34+09:00",
+      "press": "한국경제 부동산",
+      "id": "2a9bbfc62e",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "수도권서 '양육특화주택' 1577가구 공급",
+      "link": "https://www.hankyung.com/article/2026123017521",
+      "summary": "",
+      "published": "2026-12-30T17:14:45+09:00",
+      "press": "한국경제 부동산",
+      "id": "74b4df7ba3",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "동부건설, SK 용인 반도체 단지서 3213억 수주",
+      "link": "https://www.hankyung.com/article/2026123017551",
+      "summary": "",
+      "published": "2026-12-30T17:14:34+09:00",
+      "press": "한국경제 부동산",
+      "id": "b6847a6637",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "'서울 강남권 1호' 반포현대에 재초환 부담금 175억 부과",
+      "link": "https://www.hankyung.com/article/202612301709i",
+      "summary": "",
+      "published": "2026-12-30T17:00:57+09:00",
+      "press": "한국경제 부동산",
+      "id": "d1132bc5a6",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "천장서 내려오는 전기차 충전기, 3대 동시 충전…내년 신축 아파트에 설치",
+      "link": "https://www.hankyung.com/article/202612301696i",
+      "summary": "",
+      "published": "2026-12-30T16:58:36+09:00",
+      "press": "한국경제 부동산",
+      "id": "c51c0a7a12",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "두산건설 '위브' 25주년…입주 후에도 단지 찾아 불편 듣는다",
+      "link": "https://www.hankyung.com/article/202612301276i",
+      "summary": "",
+      "published": "2026-12-30T14:58:34+09:00",
+      "press": "한국경제 부동산",
+      "id": "4f42819457",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "태릉CC 6800가구 유산평가 문턱 넘었다…공원녹지 40%이상 확보",
+      "link": "https://www.hankyung.com/article/202612301116i",
+      "summary": "",
+      "published": "2026-12-30T14:14:27+09:00",
+      "press": "한국경제 부동산",
+      "id": "b6d874557e",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "연탄으로 겨울 났는데 이젠 수영장까지…아파트의 대변신 [내일의집]",
+      "link": "https://www.hankyung.com/article/2026122975646",
+      "summary": "",
+      "published": "2026-12-30T13:30:02+09:00",
+      "press": "한국경제 부동산",
+      "id": "cc8eda5e42",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "\"돌봄·육아를 아파트 안에서 해결?\"…'양육특화주택' 수도권 1577가구",
+      "link": "https://www.hankyung.com/article/202612300791i",
+      "summary": "",
+      "published": "2026-12-30T11:33:30+09:00",
+      "press": "한국경제 부동산",
+      "id": "61f221cb2a",
+      "source_id": "rss-hankyung",
+      "kind": "news"
+    },
+    {
+      "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247951",
+      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 럭키 전용 59.98㎡가 6억 9,000만 원에 거래되며 동일 단지·동일 전용면적 기준..",
+      "published": "2027-01-02T18:39:30+09:00",
+      "press": "매일경제 부동산",
+      "id": "4775984526",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247950",
+      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강서구 등촌동 우성아파트 전용 66.9㎡가 8억 6,300만 원에 거래되며 최근 3년 내 신고가를 기..",
+      "published": "2027-01-02T18:39:30+09:00",
+      "press": "매일경제 부동산",
+      "id": "7fc85cdf12",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247954",
+      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강동구 천호동삼성아파트 전용 114.65㎡가 14억 8500만원에 거래되며 동일 단지·동일 전용면적 ..",
+      "published": "2027-01-02T18:39:30+09:00",
+      "press": "매일경제 부동산",
+      "id": "4e69220386",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247952",
+      "summary": "MAI 부동산 2027년 1월 1일 국토교통부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 신도림태영타운 전용 59.88㎡ 거래가 13억 6천만원에 체결되며 동일 면적 기준 ..",
+      "published": "2027-01-02T18:39:30+09:00",
+      "press": "매일경제 부동산",
+      "id": "f359f60b4b",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247953",
+      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 영등포구 문래동3가 문래힐스테이트 전용 137.82㎡가 21억 5500만원에 거래되며 최근 3년 신고..",
+      "published": "2027-01-02T18:39:30+09:00",
+      "press": "매일경제 부동산",
+      "id": "84257c3efb",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "노원구 월계주공2단지 59.97㎡, 7억 2500만원 `최근 3년 신고가` [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247949",
+      "summary": "MAI 부동산 서울 노원구 월계동 주공2단지에서 전용 59.97㎡ 아파트가 7억 2,500만 원에 거래되며 최근 3년 내 신고가를 기록했다. 항목 내용 항목 내용 준공 1992년 ..",
+      "published": "2027-01-02T18:39:26+09:00",
+      "press": "매일경제 부동산",
+      "id": "c8494223ae",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "광진구 광장동 현대3 59.67㎡ 17억 9천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247946",
+      "summary": "MAI 부동산 2027년 1월 1일 국토교통부 실거래가 시스템에 신규 등록된 서울 광진구 광장동 현대3단지아파트 전용 59.67㎡가 17억 9천만원에 거래되며 최근 3년 내 신고가..",
+      "published": "2027-01-02T18:39:16+09:00",
+      "press": "매일경제 부동산",
+      "id": "9ede4ed77e",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "동대문구 휘경베스트빌현대 59.92㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247947",
+      "summary": "MAI 부동산 서울 동대문구 휘경동 휘경베스트빌현대에서 전용 59.92㎡가 8억 2천만원에 거래되며 최근 3년 내 신고가를 기록했다. 항목 내용 항목 내용 준공 2000년 5월 세..",
+      "published": "2027-01-02T18:39:16+09:00",
+      "press": "매일경제 부동산",
+      "id": "e8505ee2f1",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "강북구 번동 신원 59.96㎡ 4억 9천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247948",
+      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강북구 번동 신원 전용 59.96㎡ 거래가 4억 9천만원으로 최근 3년 신고가를 기록했다. 항목 내용..",
+      "published": "2027-01-02T18:39:16+09:00",
+      "press": "매일경제 부동산",
+      "id": "dc9b26327f",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“그런 아파트를 왜 사요?” 196명 중 1명 청약 … 17년 뒤 290억 된 ‘성수 대장’",
+      "link": "https://www.mk.co.kr/news/realestate/12247733",
+      "summary": "⑦ 아크로서울포레스트2008년 3월 서울 성동구 뚝섬에서 분양한 한 주상복합아파트의 청약자 명단에 낯익은 이름이 셋 있었다. 이준용 대림산업 명예회장과 장남인 이해욱 당시 부사장,..",
+      "published": "2027-01-02T13:30:00+09:00",
+      "press": "매일경제 부동산",
+      "id": "bc9012f8dc",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 자산만 무려",
+      "link": "https://www.mk.co.kr/news/business/12247869",
+      "summary": "성수동 ‘AMC플레이스 성수’ 470억원에 매입 명동 건물 4채 등 서울 주요 상권에 투자여성 의류 쇼핑몰 ‘스타일난다’를 프랑스 화장품 기업 로레알에 6000억원에 매각하며 성공..",
+      "published": "2027-01-02T03:32:25+09:00",
+      "press": "매일경제 부동산",
+      "id": "34cf9a9259",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+      "link": "https://www.mk.co.kr/news/realestate/12247860",
+      "summary": "경기도 재초환 대상 15곳 분석 2개월만에 부담금 64% 늘어 시군마다 통계 관리 제각각 재건축 사업 불확실성 키워재건축초과이익환수제(재초환)가 수도권 주택 공급의 걸림돌이 될 수..",
+      "published": "2027-01-02T02:46:40+09:00",
+      "press": "매일경제 부동산",
+      "id": "b4bed6b32a",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청",
+      "link": "https://www.mk.co.kr/news/realestate/12247857",
+      "summary": "강남 첫 재초환 부과 현장 조합장 자택 부재 이유로 “수령확인 안해 효력 논란”강남권 첫 재건축초과이익환수제(재초환) 부담금 부과 단지인 반포현대에서 175억원에 달하는 부담금 고..",
+      "published": "2027-01-02T02:43:30+09:00",
+      "press": "매일경제 부동산",
+      "id": "d8ad47f89d",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+      "link": "https://www.mk.co.kr/news/realestate/12247843",
+      "summary": "서울 강남권 고가 아파트의 문제로 여겨졌던 재건축초과이익환수제(재초환) 여파가 서울 외곽과 경기도를 넘어 지방으로 확산하고 있다. 사업 추진 당시만 해도 부담금이 미미할 것으로 ..",
+      "published": "2027-01-02T02:33:25+09:00",
+      "press": "매일경제 부동산",
+      "id": "c1f87ead38",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 175억 고지서를 우편함에 '덜렁'",
+      "link": "https://www.mk.co.kr/news/realestate/12247842",
+      "summary": "강남권 첫 재건축초과이익환수제(재초환) 부담금 부과 단지인 반포현대에서 175억원에 달하는 부담금 고지서가 조합장 자택 우편함에 꽂히는 것으로 부과 절차가 마무리된 사실이 확인됐다..",
+      "published": "2027-01-02T02:33:24+09:00",
+      "press": "매일경제 부동산",
+      "id": "decd6af6ab",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "두 달 전 8천만원→3억 … 깜깜이 재초환 산정",
+      "link": "https://www.mk.co.kr/news/realestate/12247726",
+      "summary": "경기도 재초환 대상 15곳 분석 두 달 새 부담금 집계액 64% 늘어재건축초과이익환수제(재초환)가 수도권 주택 공급의 걸림돌이 될 수 있다는 우려가 커지는 가운데 경기도의 재건축부..",
+      "published": "2027-01-02T00:38:02+09:00",
+      "press": "매일경제 부동산",
+      "id": "4932e19cab",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“빌라 공실, 외국인이 효자?”…마포·신촌 단기임대 몸값 들썩",
+      "link": "https://www.mk.co.kr/news/realestate/12247698",
+      "summary": "전세 사기 여파 등으로 외면받으며 공실 우려를 낳았던 서울 도심의 빌라와 원룸 시장에 외국인 단기임대라는 새로운 활력이 돌고 있다. 치솟는 서울 호텔 숙박비에 대한 부담과 사상 첫..",
+      "published": "2027-01-01T23:08:56+09:00",
+      "press": "매일경제 부동산",
+      "id": "37068a4d50",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "국토장관 “공공기관 지방이전 차질없도록…목소리 충분히 듣겠다”",
+      "link": "https://www.mk.co.kr/news/realestate/12247681",
+      "summary": "신년사서 주택공급 총력전 강조홍지선 국토교통부 장관이 2027년 주거 안정을 위해 주택공급에 “공공과 민간의 역량을 총동원하겠다”고 밝혔다. 1일 홍 장관은 신년사에서 “민생의 기..",
+      "published": "2027-01-01T22:07:37+09:00",
+      "press": "매일경제 부동산",
+      "id": "2dcffd180b",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“4번 다시 태어나야 가능”…월급 32% 오를때 서울 분양가 138% 올랐다",
+      "link": "https://www.mk.co.kr/news/realestate/12247680",
+      "summary": "2017년부터 2025년까지 분석 집값상승률, 임금상승률의 4배 아파트 매매가도 127% 상승해2017년부터 2025년까지 근로자 월평균 임금이 32% 오르는 동안 서울 아파트 평..",
+      "published": "2027-01-01T22:07:07+09:00",
+      "press": "매일경제 부동산",
+      "id": "0564761f3b",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "노도강도 ‘평균월세 100만원’ 시대로…용산 286만원, 중랑 102만원",
+      "link": "https://www.mk.co.kr/news/realestate/12247679",
+      "summary": "서울 全자치구 100만원 돌파 노원·도봉·중랑·강서구 등 10월 기점으로 100만원 상회 외곽일수록 월세 상승률 높아서울 25개 자치구의 아파트 평균 월세가 모두 100만원을 넘..",
+      "published": "2027-01-01T22:06:45+09:00",
+      "press": "매일경제 부동산",
+      "id": "4819a90419",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "강서구 염창동 삼성한마음 84.87㎡ 12억 3천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247657",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 강서구 염창동 삼성한마음 아파트 전용 84.87㎡가 12억 3천만원에 거래되며 최근 3년 신고가를..",
+      "published": "2027-01-01T19:49:28+09:00",
+      "press": "매일경제 부동산",
+      "id": "abfbc4b794",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247658",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 온수동 온수힐스테이트 전용 59.96㎡가 8억 2,000만 원에 거래되며 해당 면적 최근 ..",
+      "published": "2027-01-01T19:49:28+09:00",
+      "press": "매일경제 부동산",
+      "id": "d5f5f29e6a",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247659",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 동작구 상도동 힐스테이트 상도 센트럴파크 전용 118.209㎡가 22억 1,000만 원에 거래되며..",
+      "published": "2027-01-01T19:49:28+09:00",
+      "press": "매일경제 부동산",
+      "id": "9029987186",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247660",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 강동구 천호동 천호롯데아파트 전용 59.99㎡가 7억 6,500만 원에 거래되며 동일 단지·동일 ..",
+      "published": "2027-01-01T19:49:28+09:00",
+      "press": "매일경제 부동산",
+      "id": "d8f35034f7",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "노원구 태강아파트(아이파크) 49.6㎡ 7억 4750만원 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247656",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 노원구 공릉동 태강아파트(아이파크) 전용 49.6㎡ 거래가 7억 4,750만 원에 체결되며 동일 ..",
+      "published": "2027-01-01T19:49:18+09:00",
+      "press": "매일경제 부동산",
+      "id": "cc74e3a440",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "중구 신당동파라다이스 59.9㎡ 9억 9900만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247654",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 중구 신당동파라다이스 전용 59.9㎡ 거래가 9억 9,900만 원에 체결돼 최근 3년 신고가를 기..",
+      "published": "2027-01-01T19:49:18+09:00",
+      "press": "매일경제 부동산",
+      "id": "a3d6c7b63b",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "노원구 삼익4단지아파트 39.6㎡ 4억 8천만원… 최근 3년 신고가 [MAI부동산]",
+      "link": "https://www.mk.co.kr/news/realestate/12247655",
+      "summary": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 노원구 공릉동 삼익4단지아파트 전용 39.6㎡가 4억 8천만원에 거래되며 동일 면적 기준 최근 3..",
+      "published": "2027-01-01T19:49:18+09:00",
+      "press": "매일경제 부동산",
+      "id": "b678e04dd5",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“일단 시작해” 하더니 문화청 하나 옮기고 끝 … 일본 부처 지방 이전의 교훈",
+      "link": "https://www.mk.co.kr/news/world/12246972",
+      "summary": "‘용두사미’로 끝난 일본의 중앙부처 이전중앙부처 지방 이전은 일본에서도 2000년대 이후 주요 과제로 제기돼 왔다. 도쿄를 비롯한 수도권 집중화를 막고, 언제 있을지 모를 대형 자..",
+      "published": "2027-01-01T13:47:00+09:00",
+      "press": "매일경제 부동산",
+      "id": "f02bb5886e",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "무주택은 ‘숏’ 다주택은 ‘롱’ … 2027년 내 집 포지션 점검표",
+      "link": "https://www.mk.co.kr/news/realestate/12246919",
+      "summary": "기로에 선 당신에게, 손품노트 새해 편지지금 집을 매수할까, 아니면 더 기다릴까. 강남 집값이 떨어졌다는데 갈아타야 할까. 아니면 있는 것을 지키면서 관망하는 편이 나을까. 새해 ..",
+      "published": "2027-01-01T13:45:00+09:00",
+      "press": "매일경제 부동산",
+      "id": "ca0f24e409",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
+      "link": "https://www.mk.co.kr/news/realestate/12247451",
+      "summary": "서울시, 전월세 안정 위한 4대 대책 발표 정비사업 이주 관리 대상 67곳→137곳 청년·신혼부부에 1.2만가구 공공주택 공급 소형 오피스텔 주택 수 산정 제외 등 정부에 건의서울..",
+      "published": "2027-01-01T05:13:19+09:00",
+      "press": "매일경제 부동산",
+      "id": "402573a760",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "수도권 매수 열기 식었다 … '경기 핵심지' 분당·광명·하남도 꺾여",
+      "link": "https://www.mk.co.kr/news/realestate/12247198",
+      "summary": "2026년 수도권 부동산 시장에서 가파른 상승세를 보였던 경기 성남 분당과 광명, 하남의 아파트값이 연말 들어 급격히 둔화하고 있다. 고강도 대출 규제와 금리 인상으로 매수심리가 ..",
+      "published": "2027-01-01T02:09:55+09:00",
+      "press": "매일경제 부동산",
+      "id": "b757ba10e6",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "LH \"6조 이익\"이라더니 , 감사원 \"4조 손실\"",
+      "link": "https://www.mk.co.kr/news/realestate/12247189",
+      "summary": "한국토지주택공사(LH)가 2029년까지 4년간 세전 기준으로 6조원가량의 이익이 발생할 것으로 전망했지만 실제로는 4조원 손실일 것으로 예상된다는 감사 결과가 나왔다. 정부의 주택..",
+      "published": "2027-01-01T02:08:56+09:00",
+      "press": "매일경제 부동산",
+      "id": "21fa83c26d",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "김성은 대한주택건설협회 회장 “주택산업 정상화와 재도약 추진”",
+      "link": "https://www.mk.co.kr/news/realestate/12247151",
+      "summary": "김성은 대한주택건설협회(주건협) 회장이 31일 신년사를 통해 “지금 대한민국 주택건설산업은 중대한 기로에 서 있다”며 “2027년을 주택산업 정상화와 재도약의 원년으로 삼고 세 가..",
+      "published": "2027-01-01T01:56:28+09:00",
+      "press": "매일경제 부동산",
+      "id": "ea29486a19",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "평택 힐스테이트 고덕엘리스트 분양",
+      "link": "https://www.mk.co.kr/news/realestate/12247135",
+      "summary": "현대건설이 경기 평택시 고덕국제신도시에서 '힐스테이트 고덕엘리스트'(투시도)를 분양한다. 삼성전자 평택캠퍼스 인근에 들어서는 대단지로 분양가상한제가 적용된다. 31일 현대건설에 따..",
+      "published": "2027-01-01T01:53:58+09:00",
+      "press": "매일경제 부동산",
+      "id": "e2aa399218",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "반포124에 '부정청약 전수조사' 경고",
+      "link": "https://www.mk.co.kr/news/realestate/12247134",
+      "summary": "'디에이치 반포124'가 새해 청약을 앞두고 부정청약 전수조사를 알리는 안내문을 올렸다. 수십억 원의 시세차익이 기대되는 청약시장 최대어로 관심을 모으는 가운데 위장전입, 위장미혼..",
+      "published": "2027-01-01T01:53:57+09:00",
+      "press": "매일경제 부동산",
+      "id": "815ea46194",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "서울 주택공급 살아나나…인허가·착공·분양 '쑥'",
+      "link": "https://www.mk.co.kr/news/realestate/12247133",
+      "summary": "2026년 서울과 인천의 주택 착공 물량이 전년 동기 대비 각각 20%, 59%가량 늘어난 것으로 나타났다. 주택 수요가 집중된 서울에서는 인허가와 분양 물량도 큰 폭으로 증가했다..",
+      "published": "2027-01-01T01:53:56+09:00",
+      "press": "매일경제 부동산",
+      "id": "a045ebc5dd",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "현금부담 줄어든 잠실 입성…시장은 관망",
+      "link": "https://www.mk.co.kr/news/realestate/12247130",
+      "summary": "서울 강남권 아파트값 하락세가 이어지면서 주택담보대출 한도가 기존 2억원에서 4억원으로 늘어난 단지가 하나둘 등장하고 있다. 집값이 떨어진 데다 대출 한도까지 두 배로 늘면서 강남..",
+      "published": "2027-01-01T01:53:55+09:00",
+      "press": "매일경제 부동산",
+      "id": "9e2b069a97",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "한 지붕서 갈라졌는데 …'반포 대장주' 땅 소송전",
+      "link": "https://www.mk.co.kr/news/realestate/12247131",
+      "summary": "이달 청약에 나서는 서울 서초구 '디에이치 반포124'가 단지 내 일부 토지를 둘러싼 소송을 8년째 이어가고 있다. 한국토지주택공사(LH)를 상대로 시작한 소송이 이제 이웃 재건축..",
+      "published": "2027-01-01T01:53:55+09:00",
+      "press": "매일경제 부동산",
+      "id": "b2fc97444b",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "현대건설, ‘힐스테이트 고덕엘리스트’ 분양",
+      "link": "https://www.mk.co.kr/news/realestate/12246944",
+      "summary": "2122가구 분상제 적용 삼성 평택캠퍼스 배후 주거지현대건설이 경기 평택시 고덕국제신도시에서 ‘힐스테이트 고덕엘리스트’를 분양한다. 삼성전자 평택캠퍼스 인근에 들어서는 대단지로 분..",
+      "published": "2026-12-31T23:56:27+09:00",
+      "press": "매일경제 부동산",
+      "id": "477d59c3a5",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+      "link": "https://www.mk.co.kr/news/realestate/12246908",
+      "summary": "국토교통부가 서울 송파구 방이동 ‘올림픽선수기자촌’ 아파트와 올림픽프라자상가를 별개의 주택단지로 볼 수 있다는 유권해석을 내놓으면서, 그간 사업의 발목을 잡았던 상가 갈등이 해소되..",
+      "published": "2026-12-31T23:35:22+09:00",
+      "press": "매일경제 부동산",
+      "id": "84de8008b2",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "[속보] 뜨거웠던 분당 집값 주춤...서울 전셋값은 보합",
+      "link": "https://www.mk.co.kr/news/realestate/12246795",
+      "summary": "광명·하남 상승률 0.01% 그쳐 서울 아파트값 5주째 내리막 송파·강동 전셋값 낙폭 확대올해 수도권 부동산 시장에서 가파른 상승세를 보였던 경기 성남 분당과 광명, 하남의 아파트..",
+      "published": "2026-12-31T23:00:00+09:00",
+      "press": "매일경제 부동산",
+      "id": "c0368cacf3",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "서울 착공 20%·인천 59% 증가…새해 공급 기대감",
+      "link": "https://www.mk.co.kr/news/realestate/12246848",
+      "summary": "서울 인허가도 5만3000가구 육박 수도권 분양 12%·서울 48% 늘어 경기 착공은 25% 감소해 지역 온도차올해 서울과 인천의 주택 착공 물량이 지난해 같은 기간보다 각각 20..",
+      "published": "2026-12-31T22:33:55+09:00",
+      "press": "매일경제 부동산",
+      "id": "8986c3f58d",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "김경환 주금공 사장 “주택연금 20주년…적극적 제도개선으로 노후 안전판 자리매김”",
+      "link": "https://www.mk.co.kr/news/economy/12246826",
+      "summary": "내년 주택연금 출시 20주년 신년사서 주택연금 혁신 강조 청년미래 보금자리론 등 8·13 대책 차질없는 이행도김경환 한국주택금융공사(주금공) 사장이 내년 주택연금 출시 20주년을..",
+      "published": "2026-12-31T21:14:42+09:00",
+      "press": "매일경제 부동산",
+      "id": "5fde40d03f",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“동탄아파트 공구하면 축하금 쏩니다”…삼전닉스 직원용 이벤트 뭐길래",
+      "link": "https://www.mk.co.kr/news/realestate/12246793",
+      "summary": "동탄 1808가구 주상복합 이색판촉 임직원 2명 이상 계약하면 축하금 1차계약금 낮추고 중도금 납부연기경기 화성시 동탄신도시에서 분양 중인 대단지 아파트가 삼성전자와 SK하이닉스 ..",
+      "published": "2026-12-31T20:16:31+09:00",
+      "press": "매일경제 부동산",
+      "id": "a4b6006491",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "대출 조이자 ‘마마론’으로…서울 2030 집주인 60%, 가족 자금 동원",
+      "link": "https://www.mk.co.kr/news/economy/12246767",
+      "summary": "서울 아파트 청년 매수자 중 가족자원 조달 비율 59.4% 20대 70%…30대보다 높아 “스스로의 노력·소득만으로 주거 마련 가능한 환경 조성을”지난해 잇달아 시행된 대출 규..",
+      "published": "2026-12-31T19:50:44+09:00",
+      "press": "매일경제 부동산",
+      "id": "58c0d5cb26",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“도시재생에 1조 써도 탈 서울 심화... 정비사업이 근본 해법”... 정부에 백서 전달한 서울시",
+      "link": "https://www.mk.co.kr/news/realestate/12246744",
+      "summary": "서울시가 미래 세대의 주거 부담을 낮추기 위해 꾸준한 주택 공급의 중요성을 강조했다. 특히 도시재생사업 등은 근본적으로 노후주택을 개선하기 어렵다며 재개발·재건축을 통해 주택 공급..",
+      "published": "2026-12-31T19:35:46+09:00",
+      "press": "매일경제 부동산",
+      "id": "f277ee77ca",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "“계속 월세만 내면 내 집은 언제 마련해요”…서울 월세 비중 70% 넘어",
+      "link": "https://www.mk.co.kr/news/realestate/12246722",
+      "summary": "지난달 서울 주택 임대차 거래 중 월세가 차지하는 비중이 70%를 넘어섰다. 올해 들어 서울 아파트 시장에서도 월세 거래가 절반을 웃돌면서 전세의 월세화 현상이 한층 가속화되는 모..",
+      "published": "2026-12-31T19:02:42+09:00",
+      "press": "매일경제 부동산",
+      "id": "82e8aa1f40",
+      "source_id": "rss-mk",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+      "link": "https://www.yna.co.kr/view/AKR20261231151700003",
+      "summary": "(서울=연합뉴스) 박초롱 기자 = SK하이닉스가 전략·재무·영업 등 주요 부서를 SK그룹 본사가 있는 서울 종로구 SK서린빌딩으로 옮긴다.",
+      "published": "2027-01-02T07:05:00+09:00",
+      "press": "연합뉴스 경제",
+      "id": "4b1b21b7ec",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
+      "link": "https://www.yna.co.kr/view/AKR20261230162100003",
+      "summary": "(세종=연합뉴스) 오진송 기자 = 새해 첫 주 서울 서초구 반포동 &apos;디에이치 반포124&apos;를 포함해 전국에서 2천여가구가 공급된다.",
+      "published": "2027-01-02T06:05:00+09:00",
+      "press": "연합뉴스 경제",
+      "id": "6ca47d9a3c",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "[신년사] 홍지선 국토장관 \"주택공급 전격전…공공·민간 역량 총동원\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101023300003",
+      "summary": "(서울=연합뉴스) 임기창 기자 = 홍지선 국토교통부 장관은 새해 공공과 민간의 공급역량을 총동원해 주택 공급에 속도를 내며 주거 안정에 힘쓰겠다...",
+      "published": "2027-01-01T09:00:00+09:00",
+      "press": "연합뉴스 경제",
+      "id": "cad084a8e9",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
+      "link": "https://www.yna.co.kr/view/AKR20261231103900052",
+      "summary": "(진주=연합뉴스) 박정헌 기자 = 경남 진주시는 국토교통부 주관 &apos;2026년 하반기 특화주택 공모사업&apos;에서 &apos;청년특화주택&apos; 부문에 최종 선정됐다...",
+      "published": "2027-01-01T08:35:00+09:00",
+      "press": "연합뉴스 경제",
+      "id": "550805b965",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용",
+      "link": "https://www.yna.co.kr/view/AKR20261231122500530",
+      "summary": "(서울=연합뉴스) 송진원 기자 = 새마을금고가 출자한 지 1년이 지나지 않은 회원에 대한 주택담보대출 제한을 풀었다. 실수요자의 자금 조달 부담...",
+      "published": "2027-01-01T08:00:03+09:00",
+      "press": "연합뉴스 경제",
+      "id": "5477c58f12",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "[5대 금융회장 전망] ③ 가계대출 숨통…서울 아파트값 전망 엇갈려",
+      "link": "https://www.yna.co.kr/view/AKR20261231156400002",
+      "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장들의 올해 서울 아파트값 전망이 소폭 하락에서 보합, 상승까지 엇갈렸다....",
+      "published": "2027-01-01T06:01:03+09:00",
+      "press": "연합뉴스 경제",
+      "id": "3894810736",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231082051003",
+      "summary": "(서울=연합뉴스) 오예진 기자 = 서울 아파트값이 5주 연속 하락한 가운데 전셋값은 99주 만에 상승 행진을 멈추고 보합으로 전환했다.",
+      "published": "2026-12-31T19:01:13+09:00",
+      "press": "연합뉴스 경제",
+      "id": "42ba1b6783",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "새해 은행 대출 문턱 낮아진다…신한·우리·하나 신용대출 확대(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261231050052002",
+      "summary": "(서울=연합뉴스) 채새롬 이도흔 기자 = 새해 주요 은행들이 신용대출 한도를 확대하고 주택담보대출 취급 제한을 일부 완화하면서 실수요자들의 대출...",
+      "published": "2026-12-31T15:15:35+09:00",
+      "press": "연합뉴스 경제",
+      "id": "73b534530c",
+      "source_id": "rss-yna",
+      "kind": "news"
+    },
+    {
+      "title": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
+      "link": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
+      "summary": "지난해 서울에서 월세가 가장 비싼 아파트는 용산구 한남동 ‘나인원한남’으로 월세가 4000만 원에 이르렀다. 월세 1000만 원 이상 계약도 전년보다 27% 가량 늘었다. 서울 25개 자치구의 아파트 평균 월세가 모두 100만 원을 넘어서는 등 외곽 지역에서도 월세 부담이 커지고 있다.1일 국토교통부 실거래가 공개시스템에 따르면 지난해 3월 나인원한남 전용면적 244㎡는 보증금 3억 원, 월세 4000만 원에 계약됐다. 1년 치 월세만 4억8000만 원에 이른다. 성동구 성수동1가 ‘아크로서울포레스트’ 전용 198㎡도 지난해 11월 보증금 10억5000만 원, 월세 3255만 원에 갱신 계약이 체결됐다.지난해 서울 아파트 월세 1000만 원 이상 계약은 344건으로 2025년(271건)보다 26.9% 늘었다",
+      "published": "2027-01-01T15:23:00+09:00",
+      "press": "동아일보 경제",
+      "id": "9768a23199",
+      "source_id": "rss-donga",
+      "kind": "news"
+    },
+    {
+      "title": "같은 59㎡도 설계 따라 달라진다…소형 아파트 ‘공간 경쟁’",
+      "link": "https://www.donga.com/news/Economy/article/all/20270101/135301352/1",
+      "summary": "소형 아파트 시장에서 전용면적 못지않게 공간 활용도가 중요한 경쟁력으로 떠오르고 있다. 분양가 상승으로 전용 59㎡를 선택하는 수요가 늘면서 같은 면적이라도 거실과 주방의 개방감, 수납공간, 동선 등에 따라 주거 만족도가 달라지기 때문이다. 건설업계도 평면 설계를 차별화해 제한된 공간의 활용도를 높이는 데 주력하고 있다.1일 한국부동산원에 따르면 지난해 상반기 전국 전용면적 60㎡ 이하 아파트 매매 거래량은 12만3264건으로 전년 동기보다 7.98% 증가했다. 최근 5년간 상반기 기준 가장 많은 거래량이다.반면 소형 아파트 공급은 줄어들고 있다. 부동산R114에 따르면 지난해 전국 소형 아파트 입주 물량은 3만8499가구로 2025년보다 27.23% 감소할 전망이다. 전용 59㎡와 84㎡의 평균 분양가 격",
+      "published": "2027-01-01T08:09:56+09:00",
+      "press": "동아일보 경제",
+      "id": "493d4acd68",
+      "source_id": "rss-donga",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 최고 월세 4000만원…평균 100만원 미만 자치구 ‘0곳’",
+      "link": "https://www.donga.com/news/Economy/article/all/20270101/135301279/1",
+      "summary": "2026년 서울에서 월세가 가장 비싼 아파트는 월 4000만 원에 계약된 용산구 ‘나인원한남’으로 나타났다.지난해 10월부터 평균 월세가 100만 원을 밑도는 자치구는 한 곳도 남지 않았다. 초고가 월세는 용산·강남 등 일부 지역에 집중됐지만 월세 부담은 서울 외곽 지역까지 확산하는 모습이다.월세 1000만 원 이상 계약 330건…용산·강남 등 4개 구에 88% 집중1일 국토교통부 실거래가 공개시스템에 따르면 지난해 체결된 서울 아파트 월세 계약 가운데 월세가 가장 높은 거래는 용산구 한남동 나인원한남 전용 244㎡다.지난해 3월 보증금 3억 원, 월세 4000만 원에 계약됐다. 1년 치 월세만 4억 8000만 원이다.월세 4000만 원은 한국부동산원이 집계한 지난해 11월 서울 아파트 평균 월세(170만 ",
+      "published": "2027-01-01T07:27:01+09:00",
+      "press": "동아일보 경제",
+      "id": "8b2f980bb3",
+      "source_id": "rss-donga",
+      "kind": "news"
+    },
+    {
+      "title": "전국 주택 인허가 1년새 20% 감소, 역대 최저",
+      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300113/2",
+      "summary": "지난해 1∼11월 전국 주택 인허가 물량이 관련 통계 집계 이래 가장 적은 것으로 나타났다. 주택 공급 지표인 인허가·착공·준공 물량이 수도권에서 전년 동기 대비 일제히 감소하며 중장기적으로 공급 부족이 심화될 수 있다는 전망이 나온다. 31일 국토교통부가 발표한 지난해 11월 주택통계에 따르면 2026년 1∼11월 전국 주택 인허가 물량은 22만4546채로 전년 동기(27만9884채) 대비 19.8% 감소했다. 1∼11월 기준 직전 최저치였던 2010년(22만9039채)보다 2% 줄어들며 2007년 관련 통계 집계 이래 가장 적었다. 지역별로는 수도권이 13만1301채로 전년 동기(14만3182채) 대비 8.3% 줄었고 같은 기간 지방도 31.8% 감소했다. 준공 물량도 전국적으로 감소하는 추세다. 1∼1",
+      "published": "2027-01-01T00:30:00+09:00",
+      "press": "동아일보 경제",
+      "id": "39a740bf83",
+      "source_id": "rss-donga",
+      "kind": "news"
+    },
+    {
+      "title": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
+      "link": "https://www.sedaily.com/article/20133456",
+      "summary": "",
+      "published": "2027-01-01T21:44:09+09:00",
+      "press": "서울경제 부동산",
+      "id": "7d53e6f978",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "김성은 주건협 회장 “2027년 지방 DSR 배제 등 3대 과제 집중”",
+      "link": "https://www.sedaily.com/article/20133114",
+      "summary": "",
+      "published": "2027-01-01T14:00:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "ad18fbef79",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "[신년사] 홍지선 국토부 장관 “공공·민간 역량 총동원해 주택공급 전격전”",
+      "link": "https://www.sedaily.com/article/20133382",
+      "summary": "",
+      "published": "2027-01-01T10:21:42+09:00",
+      "press": "서울경제 부동산",
+      "id": "005a8bcf96",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 하락 전환했지만…주택 공급 확대 ‘숙제’",
+      "link": "https://www.sedaily.com/article/20133286",
+      "summary": "",
+      "published": "2027-01-01T08:01:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "f88d96e263",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서울 주택 인허가·착공·분양 일제히 증가…준공은 22% 감소[코주부]",
+      "link": "https://www.sedaily.com/article/20133290",
+      "summary": "",
+      "published": "2027-01-01T06:05:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "24c13cc0fd",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "매매가 이어 전셋값도 하락 초읽기…서울 아파트 98주 상승 끝[집슐랭]",
+      "link": "https://www.sedaily.com/article/20133291",
+      "summary": "",
+      "published": "2027-01-01T06:00:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "cf22a66cfa",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서울시, 정부에 재초환 재검토·토허제 완화 촉구…“전월세 불안 대응해야”",
+      "link": "https://www.sedaily.com/article/20133289",
+      "summary": "",
+      "published": "2026-12-31T18:23:00+09:00",
+      "press": "서울경제 부동산",
+      "id": "3cab8082c1",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "BS한양, 고흥 BESS 준공…상업운전 돌입",
+      "link": "https://www.sedaily.com/article/20133268",
+      "summary": "",
+      "published": "2026-12-31T17:48:25+09:00",
+      "press": "서울경제 부동산",
+      "id": "f6541a1f0a",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서울 전셋값 98주만에 상승 멈춰…월세지수는 역대 최고",
+      "link": "https://www.sedaily.com/article/20133160",
+      "summary": "",
+      "published": "2026-12-31T15:50:14+09:00",
+      "press": "서울경제 부동산",
+      "id": "ea3f388e75",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "18년만에 사업시행인가…전농8, 1728가구 주거단지 조성 속도",
+      "link": "https://www.sedaily.com/article/20133150",
+      "summary": "",
+      "published": "2026-12-31T15:33:26+09:00",
+      "press": "서울경제 부동산",
+      "id": "fff972c0a8",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서초구 “재초환 부담금 추가 감경 검토”",
+      "link": "https://www.sedaily.com/article/20133125",
+      "summary": "",
+      "published": "2026-12-31T14:43:07+09:00",
+      "press": "서울경제 부동산",
+      "id": "e5eddeb06b",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "세계유산영향평가 마친 태릉CC…내년 지구지정·2029년 착공[코주부]",
+      "link": "https://www.sedaily.com/article/20132910",
+      "summary": "",
+      "published": "2026-12-31T06:13:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "631fee70fa",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "강남 첫 재초환 부담금 현실화…반포현대 175억 원 부과에 소송전 예고[집슐랭]",
+      "link": "https://www.sedaily.com/article/20132908",
+      "summary": "",
+      "published": "2026-12-31T06:11:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "077ddfe8c0",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "새해 서울 집값은 강보합…전월세는 ‘3% 이상 상승’이 81%[코주부]",
+      "link": "https://www.sedaily.com/article/20132907",
+      "summary": "",
+      "published": "2026-12-31T06:09:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "c88324bb76",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서울 주택 인허가 늘었지만 준공 22% 줄어 공급난 여전",
+      "link": "https://www.sedaily.com/article/20132909",
+      "summary": "",
+      "published": "2026-12-31T06:00:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "cf13056969",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "“경기 남부 집값 더 오른다” 80%…지방은 하락이 대세",
+      "link": "https://www.sedaily.com/article/20132833",
+      "summary": "",
+      "published": "2026-12-30T17:59:03+09:00",
+      "press": "서울경제 부동산",
+      "id": "026a38cdf0",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "“세제·대출규제가 내년 집값 흐름 좌우”",
+      "link": "https://www.sedaily.com/article/20132827",
+      "summary": "",
+      "published": "2026-12-30T17:57:06+09:00",
+      "press": "서울경제 부동산",
+      "id": "e1e62e2edd",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "이한우 현대건설 대표 “만드는 안전서 지키는 안전으로”",
+      "link": "https://www.sedaily.com/article/20132822",
+      "summary": "",
+      "published": "2026-12-30T17:55:20+09:00",
+      "press": "서울경제 부동산",
+      "id": "26156e90ef",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "반포현대 1인당 2.2억…재건축 조합은 행정소송 채비",
+      "link": "https://www.sedaily.com/article/20132752",
+      "summary": "",
+      "published": "2026-12-30T17:03:40+09:00",
+      "press": "서울경제 부동산",
+      "id": "644f8dedd8",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "국내 첫 영구임대 ‘하계5단지’, 37년 만에 재건축…오세훈 “타워팰리스 같이 짓겠다”",
+      "link": "https://www.sedaily.com/article/20132702",
+      "summary": "",
+      "published": "2026-12-30T16:04:10+09:00",
+      "press": "서울경제 부동산",
+      "id": "c6627d77a4",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "내년 든든전세 4500가구로 확대",
+      "link": "https://www.sedaily.com/article/20132639",
+      "summary": "",
+      "published": "2026-12-30T14:42:24+09:00",
+      "press": "서울경제 부동산",
+      "id": "e89981c67e",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "전남광주에 첫 래미안 짓는다…2조 규모 신가동 재개발 수주",
+      "link": "https://www.sedaily.com/article/20132634",
+      "summary": "",
+      "published": "2026-12-30T14:39:48+09:00",
+      "press": "서울경제 부동산",
+      "id": "51a250b2a7",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "내년 1월 7일 설 승차권 예매 시작…부정승차 부가운임 3배로",
+      "link": "https://www.sedaily.com/article/20132630",
+      "summary": "",
+      "published": "2026-12-30T14:32:54+09:00",
+      "press": "서울경제 부동산",
+      "id": "ad6099bd93",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "창릉지구에 분양가 25%만 내고 입주…지분적립형 첫 적용",
+      "link": "https://www.sedaily.com/article/20132625",
+      "summary": "",
+      "published": "2026-12-30T14:29:10+09:00",
+      "press": "서울경제 부동산",
+      "id": "bd95f5f909",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "민간 도심복합개발 용적률 500% 제한…과밀개발 방지",
+      "link": "https://www.sedaily.com/article/20132587",
+      "summary": "",
+      "published": "2026-12-30T13:27:34+09:00",
+      "press": "서울경제 부동산",
+      "id": "4bdbfc6b9e",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "산불에 집 잃은 노부부, 새 보금자리로…현대ENG 모듈러 주택 기증",
+      "link": "https://www.sedaily.com/article/20132564",
+      "summary": "",
+      "published": "2026-12-30T12:40:30+09:00",
+      "press": "서울경제 부동산",
+      "id": "f75b43e0d7",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "정부, 태릉CC 세계유산영향평가 완료…2029년 9월 첫 삽",
+      "link": "https://www.sedaily.com/article/20132563",
+      "summary": "",
+      "published": "2026-12-30T12:38:57+09:00",
+      "press": "서울경제 부동산",
+      "id": "30c54b19b3",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "한화건설부문, 포레나에 천장형 전기차 확대...이브이시스와 MOU",
+      "link": "https://www.sedaily.com/article/20132487",
+      "summary": "",
+      "published": "2026-12-30T10:13:56+09:00",
+      "press": "서울경제 부동산",
+      "id": "3515b4fa71",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "IPARK현대산업개발, 아이파크 조경 새단장…‘사유의 정원’ 선보여",
+      "link": "https://www.sedaily.com/article/20132484",
+      "summary": "",
+      "published": "2026-12-30T10:12:02+09:00",
+      "press": "서울경제 부동산",
+      "id": "871091a80d",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "재정 지원에도 사업성 확보 난항…모듈러주택 발주 주춤[집슐랭]",
+      "link": "https://www.sedaily.com/article/20132354",
+      "summary": "",
+      "published": "2026-12-30T07:08:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "871f28ae43",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "등록임대 양도세 특례 축소에 반발…임대인 490명 헌법소원",
+      "link": "https://www.sedaily.com/article/20132355",
+      "summary": "",
+      "published": "2026-12-30T07:07:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "4f7a4ff792",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "‘닥공’ 카드라더니...모듈러주택 발주 줄줄이 취소",
+      "link": "https://www.sedaily.com/article/20132338",
+      "summary": "",
+      "published": "2026-12-29T18:31:33+09:00",
+      "press": "서울경제 부동산",
+      "id": "60270ae4c5",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "아파트와 빌라 사이…중간 규모 도심주택 도입 논의",
+      "link": "https://www.sedaily.com/article/20132337",
+      "summary": "",
+      "published": "2026-12-29T18:27:44+09:00",
+      "press": "서울경제 부동산",
+      "id": "25a8324e46",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "59㎡는 대부분 저층…물량 많은 84㎡ 노려볼만",
+      "link": "https://www.sedaily.com/article/20132324",
+      "summary": "",
+      "published": "2026-12-29T18:13:38+09:00",
+      "press": "서울경제 부동산",
+      "id": "13f388e3cc",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "“등록임대주택 세제특례 축소 부당”…임대인협회 헌법소원",
+      "link": "https://www.sedaily.com/article/20132320",
+      "summary": "",
+      "published": "2026-12-29T18:08:27+09:00",
+      "press": "서울경제 부동산",
+      "id": "93082d6b6d",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "2년 만에 적자 632억 줄인 LX공사…“2027년은 경영 정상화 원년”",
+      "link": "https://www.sedaily.com/article/20132258",
+      "summary": "",
+      "published": "2026-12-29T17:21:55+09:00",
+      "press": "서울경제 부동산",
+      "id": "8d42053882",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "57년 된 가산동 노후공장, 게임·XR 품은 복합문화공간으로 탈바꿈",
+      "link": "https://www.sedaily.com/article/20132205",
+      "summary": "",
+      "published": "2026-12-29T16:16:15+09:00",
+      "press": "서울경제 부동산",
+      "id": "a79460bf6d",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "항만 물류 현장 찾은 정몽규 HDC 회장 “수출 최전선 멈추지 않도록 실행력 갖추자”",
+      "link": "https://www.sedaily.com/article/20132175",
+      "summary": "",
+      "published": "2026-12-29T15:26:37+09:00",
+      "press": "서울경제 부동산",
+      "id": "b5fd39da36",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서소문고가 붕괴, 이상징후 대처 미흡 탓",
+      "link": "https://www.sedaily.com/article/20132147",
+      "summary": "",
+      "published": "2026-12-29T14:58:46+09:00",
+      "press": "서울경제 부동산",
+      "id": "0e9866bc1c",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "공사비 37% 뛰어도 검증 없어… 정비조합 위법 244건 적발",
+      "link": "https://www.sedaily.com/article/20132140",
+      "summary": "",
+      "published": "2026-12-29T14:54:28+09:00",
+      "press": "서울경제 부동산",
+      "id": "24a5618847",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "양산도시철도 31일 운행 시작…노포~북정 25분만에 달린다",
+      "link": "https://www.sedaily.com/article/20132120",
+      "summary": "",
+      "published": "2026-12-29T14:31:48+09:00",
+      "press": "서울경제 부동산",
+      "id": "9e956630a0",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "DL㈜, 디타워·글래드 호텔·아크로 라운지 연말 시즌 연출",
+      "link": "https://www.sedaily.com/article/20132085",
+      "summary": "",
+      "published": "2026-12-29T13:42:53+09:00",
+      "press": "서울경제 부동산",
+      "id": "80059d3de3",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "데이터센터 도심 확산 본격화…주민 우려 불식이 관건",
+      "link": "https://www.sedaily.com/article/20132083",
+      "summary": "",
+      "published": "2026-12-29T13:36:46+09:00",
+      "press": "서울경제 부동산",
+      "id": "b8dacee8ea",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "잠실5단지 1조968억 부담금 통지…재초환 폐지 요구 확산",
+      "link": "https://www.sedaily.com/article/20132082",
+      "summary": "",
+      "published": "2026-12-29T13:35:34+09:00",
+      "press": "서울경제 부동산",
+      "id": "a1cef08280",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "서울시 “한양도성 세계유산 등재, 규제 개선 없으면 철회 검토”",
+      "link": "https://www.sedaily.com/article/20132042",
+      "summary": "",
+      "published": "2026-12-29T11:30:04+09:00",
+      "press": "서울경제 부동산",
+      "id": "4ecd6a4a07",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "고양 창릉·남양주 왕숙 등 1만 가구 조기 착공…공사비도 119억 절감[코주부]",
+      "link": "https://www.sedaily.com/article/20131892",
+      "summary": "",
+      "published": "2026-12-29T06:30:05+09:00",
+      "press": "서울경제 부동산",
+      "id": "bcd2a8b08a",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "내년 재건축·재개발 100조 넘본다…‘압여목성’서 ‘목송분광’으로[집슐랭]",
+      "link": "https://www.sedaily.com/article/20131891",
+      "summary": "",
+      "published": "2026-12-29T06:18:10+09:00",
+      "press": "서울경제 부동산",
+      "id": "812da139cb",
+      "source_id": "rss-sedaily",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 새해 ‘8국 42과’ 조직개편…민선 9기 ‘강남 대전환’ 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YRG82UC05SHQ2T2kxRUVtS1R3MmpPem5iYjFhY2VhV0dndDZ1b3FxSDhhaXBqdXpYXzZiTk52bGkwbWFlT3B4N2NfZzVYdHZVZEpObnliTmVHS2dGbVpJY2xFQQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:21:48+09:00",
+      "press": "강남포스트",
+      "id": "8ae3a67be1",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "다중운집 인파사고 대비 국민행동요령",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9haTlkTmUyaXdUQl90S3puODdtWjN1WFFUN1B6SVRIekxENG9SZ3FFa2JQTXp0RGZCS2Ezdkk1eWRzOTJPWVpBQ3RVZUxWdXRpMDJraUJRVlJqR3h4MEZiZWNVTnNITFVqWWlfZHE1MlN1eDF1bkE?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:44:57+09:00",
+      "press": "강남구청",
+      "id": "b29e4bac8d",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "서울 강남구, 재건축·문화관광·교통 전담 강화…8국 42과로 조직개편",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPajNJa3l2bHRKak1zZ0praEpWVnVQblhjN0EyUTQ5azFCa3YyS2JLbEcxVUtXRGJocC1CdkRKUWxya1BwMUFScW5SUTB6WC16N3l4bHd4ZGN1R1J2RWFHQ1k1cWZoc3lpejR6MS15U3NHbWNib2FpQ25oX3FfbEJIbGluZDh1N0hGcDFmRWdRWUFmVVBGYTlJRkk4a3VBdmREUVVlV2lsNXlwdFA4TXJSb3N0bk12cThKeERINFlhcVpVbGdwa29fTnhINFowaGdfMUFGb1Ywd0xrWHZGZmdRWlpyd2wzNzhod2lwTm5GeEQ1OWZQc2xXeV9hOFJBTzNpamdTSGlmcnpKYmZiU0RKTVk1N1dwOXFKbmoyQW9tQWt0UQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:21:00+09:00",
+      "press": "데일리안",
+      "id": "0f5535014c",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "새해부터 강남구 본청 6국서 8국으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUHlXb1pIRFhyZjgwekNIdnp3Si1oLVQtWWNnUnkyX1U4ZGxSYWdxRkx0eHJ1VUJUQS1UM0JodGZla21zdkphdHhZQ1ZseXNuX1ZxbGR1dUJqNHZWWlg3enBuN3luTmtseTRZ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:56:26+09:00",
+      "press": "강남내일신문",
+      "id": "37fa8fd2a3",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 내년 1월 1일 '8국 42과' 조직개편 시행…재건축·AI·문화 집중",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrTkZudWJGV2lxUEFHTDlCeUtwYWs1cnhadUY3c051WXdwUXRTd0dMam9VWF8zbktRUVlKSnZlMXQ0V1IwQkNxbFRzVklZR1VxTWVocnljSV85R2FMN0VkWWIxajlBcF9JMllteGRscw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T08:48:15+09:00",
+      "press": "톱뉴스",
+      "id": "d12c957559",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "반포현대 재초환 취소소송…1인당 2억 1850만원 불복",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSi0zZkppakd1aVhHMUN1eUJfUkRSbUplZEM1b0NYUGFmRml5NENHdGItR3pCdkFmcFRiMXhxcElWVXFJZmduaVZ4WUFfMTJRUDFHaDhmTzU2NzhoTlJFUDZaQTNvMXNK?oc=5",
+      "summary": "",
+      "published": "2027-01-01T12:30:00+09:00",
+      "press": "자본시장뉴스",
+      "id": "8a3424061b",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "\"본격 강남 대전환\"…강남구, 내년 1월 1일 `8국 42과` 조직개편 시행",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tTTBQdVdJRFZkeTZhTmRadmtWN2FnWC05TVR4OENWd0huYnFTMXNjRk5ZUGJIRi1ZUHN5Z2dDQjl2VlM2c3k4?oc=5",
+      "summary": "",
+      "published": "2026-12-31T07:06:00+09:00",
+      "press": "경기인터넷신문",
+      "id": "8a37ade168",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, ‘강남 대전환’ 본격 시동, 2027년 새 조직 출범",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OUnNMalNPUjJPSEtZNFpwUHN3bklwUHktalRRR3loaGwyYk1sTW53WU1oWlVYRktzZ1RkcGhlQkxHT2FsOVlEdEEzYS10bjVZb2NBRG9xQ1FvMG9vODVld0l4Ulh3b2g4Y09JQ254UEjSAXRBVV95cUxNLU1ieWNxNEFGUDkyRW9FeWZjcGVkbUU2bDl0UzZpTllDRl9GVlR0RkZ3U0FFQ3JLTWFpN2d0cS1QTGVDLXpJbW5LMkY4emZXT2Y3VWV2MHQxV2NkOHR5dGtKX25pZWEwSzVvTHl1SEt2NGhkOA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:15:00+09:00",
+      "press": "이뉴스투데이",
+      "id": "2d7b718a36",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 내년 1월1일 ‘8국 42과’ 조직개편 시행…‘강남 대전환’ 본격화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0weEZXMVRDcDhVQmkyZ21wRGptVXR5SDAwUFZZNFNTSm9VVHdtQkZVTDFNaV9JWTN1TnZGUl80R2d4OFdMa2F5dGZBQ1hocml3cC1CM3dINzV4T2JkSWQ2MXQwS1Q5a0ZEM1dZ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T12:26:11+09:00",
+      "press": "시정일보",
+      "id": "6a099afbae",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 민선 9기 ‘강남 대전환’ 위한 조직개편 단행",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpLUEwS0RwQ2dTOGV0UW5fV3NrdjlGVENYQUx3R2R3MC1KV3Jlb0JoYjhLSnBtNThwSlQzYVFEMGs4TnQ5NF9Hel9pTHpqMjgyZkwzMXlQakpDNm15UXRUYmxFVGlnMm1lSEszVC1Wek5nR0Zk?oc=5",
+      "summary": "",
+      "published": "2026-12-31T12:48:40+09:00",
+      "press": "글로벌뉴스통신GNA",
+      "id": "fcfa6023da",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 눈·한파 예보에 '새해 해맞이 행사' 취소",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YWXoyTENQcktGMzZDZXFRZlZFdmRMQk9HVlp1VVhNMXV6UVpwN01PSUhwQ3RxSjZlc1pkcDd1ZmhfQ0RRUVZ2Y2lMcXk3M2NSdXpWZWF5bXdyamPSAWBBVV95cUxQbHkzRmVHX3drb2JSQkNKaGNGdklDdEtsWTdwUmJKaS1iWHdSRjBhdzRYcVpDQURrQVBXcC16YlFQeTV6bU5PNmk0NHQ0eHVFX05FYmRLYkh6QV9tYkl5c04?oc=5",
+      "summary": "",
+      "published": "2026-12-30T11:31:13+09:00",
+      "press": "연합뉴스",
+      "id": "bb1e607e0f",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구 조직개편 키워드는 ‘AI’와 ‘돌봄’…새해부터 달라지는 것들",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uazBGNm1jNHlFbW5Rc1BpbTZCUjdwUGpNRnhhQ25pTjJxQURQdjFPMnNrRTNqNDJfQW5SUW5qc3VrdDdVT0ZZdTNtLWd4ZWlqQjBfV2tiamowR0U?oc=5",
+      "summary": "",
+      "published": "2027-01-01T08:52:01+09:00",
+      "press": "아시아통신",
+      "id": "aced733bab",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "민선9기 ‘강남 대전환’ 본격화...강남구, ‘8국 42과’ 조직개편 시행",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zamFLVjBZOHBzQnRhdldxbkpacHp0ZnJ1Q1hJTmdLTDVfU0NHdmNacmk5SU9zYzEwNHpIcDgtekJVQzJGa1oyZmVtSkttWE9mbEk3ZzM0RGhvSUUxenI0TlZFMnNpMHZ4eW9J?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:33:41+09:00",
+      "press": "한강타임즈",
+      "id": "acd9db2a78",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 내년 1월 ‘8국 42과’ 조직개편 단행…재건축·AI·로봇 행정 강화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mSTBEOUN6dTZVbjdiUlBxVUhaeGFTeUVCb21ZdktSTE9NRTNYMld4NjMzRHJOZG41aXdEMF9vTXVZN3FIWTI2WWVfc0hLY3E5enc0Q1k0Tkxwb0UxR3h3S2o2QzBpWkdSaWfSAW5BVV95cUxQcnZVeEVKQ216a1dTb3VzalJJdWtmTm9VMktuVEEtZmg4SjhmTzJHbW9kRTAycGsxdVR0N2Z5b2RldjBYQ3BTd3hqTExKVHdJWkM4dEc3SGNKZ2UzODY1OWVmR3BEUWRMQ1VyLWtWUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:52:45+09:00",
+      "press": "퍼블릭타임스",
+      "id": "28dfda814c",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, ‘민선9기 강남 대전환’ 조직개편 마무리… 내년 1월 1일 본격 시행",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iLW90SmJJdnVJUWwtSjdENWt6QWZBR0tYdTFwX3E3cHFCdzIybkNCMmt4dkpjWFpuZURIVXVNQ2U1QTVTa1BDbUhCa2dKWGRmT0JRTXA2d2RJejZoS1JobWh5SG1ka25XWnkwcw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:13:39+09:00",
+      "press": "파이낸스투데이",
+      "id": "7451489268",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "[김현기 강남구청장 신년사] 법고창신(法古創新), 강남 대전환을 열겠습니다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zaUc1YVhfNzNhbkx4c3V4NzdWd1lKeWhpRXdCMXFMZFVIR2JBUTh2bUVxUDg1RkFWQm1DY09zMDQ5SkJrbmF4U25INzd0NXNnUHNxYjhTZ3M4Y2NXTFNKR1hhbjA0WElVUnJv?oc=5",
+      "summary": "",
+      "published": "2027-01-01T00:00:00+09:00",
+      "press": "시정일보",
+      "id": "2a6675f5fc",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 18기 미디어폴로 새해 희망 쓴다...2027 새해 카운트다운 영상 송출",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1fVGMtTXNuZkg3Qnk0QjNkMWR2elpyOXA4aDhZYjVXNjFiakUzeFVnVU1yQjR4WkJWWXYxZFpieWNJcG8?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:47:00+09:00",
+      "press": "인디포커스",
+      "id": "55b66314ed",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "서울 강남구, 2027년 조직개편 시행…6국에서 8국 체제로 확대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5T3pGRW1WbFUzQU0xblRFcjJneWxmbXdZWTZGWVR2cEVHZXdwWjF2NVVpUW1PVXVIcFNPNGRwckp5QnlGUHdwbWFRZXhkdF9kaExqY3ZYR0x0aEs0RzJhTy1CVnc2MWtKVlJIenJKRQ?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:38:08+09:00",
+      "press": "여성종합뉴스",
+      "id": "66ba1f348a",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "서울도 아닌데 ‘20억 클럽’ 가입한 광명 이 단지[랜선임장]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TeFNkb3YwRElxVmxtc1dhWk9mMFc3WFZrS2hTSDhGeU5uNFRRdmRhYVFnY1VQU3EtOHFJT2gwQlA5SWlsSVlWQ3V2WXI0WTAySnZZQkM5Y0NQUzdITGVwVXBIVmI2T1NFd21N?oc=5",
+      "summary": "",
+      "published": "2027-01-01T08:00:03+09:00",
+      "press": "이데일리",
+      "id": "1f948b8000",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 내년 조직개편…'인공지능로봇과' 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53TmdJNVZLbExRVnI4Qm1NTEYzX1NWbnBHVGZROXZqUzl0SmR5V1l4anAxb0hmYVRnMXVuVk4yWFZ0R0ZWd3RtQ2t6MEpHdmhiRWNMZGl3SkRvS0stRVpsaNIBeEFVX3lxTE9RcFdyWTJaYkxPT0Zzd3QtV2o0cUItUks2Z2EwNm1MY3JXUXdDclkwb2VCa3p6aWxwblZWeXM0SlIyS2tRT05VM0dEWkpkTS0yTER3UkdLYlVWWXNQX0s4amxKYTluVDMxbjZEUlF1WVhxYnVZSmQ2Uw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T16:36:31+09:00",
+      "press": "뉴시스",
+      "id": "75dc572e29",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "“올겨울방학 AI 자격증 정복!” 강남인강, AICE 특강 확대",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oTVZoVGVzQU9pWFFWQ3FlbmRaQjdIbjYxSTlIemQ2S0pqTEt0QkEwMWpBa3FoX2FpRGhjOXZsSnlicEVIdkxuOGRxZHBQb3Y5TmxqUG4zc0E2TjJSclBWLW9Kb3dpMDd0?oc=5",
+      "summary": "",
+      "published": "2026-12-30T10:44:30+09:00",
+      "press": "서울자치신문",
+      "id": "5a8591a393",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 눈·한파 예보에 ‘2027 해맞이 행사’ 전면 취소:시대일보",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGZHRtYkxobm54RU1wdktqWFVXeTVNejg3aDMxUTlITGZjWWs3SnhTOUlzSUdPUUpHZTBEek1Dd29TalFpWEMtUTFqeElNTnYtMkI5YzNEc9IBZ0FVX3lxTE1HV0V6YWotNXFMRWxlbE5xWklXY05vRFlwUFdNeVpKT2tQczAxN2R6MkVvc3dXR1JGUXo0cjhHbjl4Ry1YM2xIc1hBa0JUc1dLbzR0T2FTbnc1Y3JOOWx0UmNtcTQ3QjA?oc=5",
+      "summary": "",
+      "published": "2026-12-30T15:43:00+09:00",
+      "press": "시대일보",
+      "id": "b8f6dd7803",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "강남구, 주민생활국·미래경제국 신설로 6국에서 8국으로 개편",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaNnp2ZXhuYXcwOTdiOXBLZDZrTmo1ZktxdlozNUdmQnZEbXVhU05CRmV4ZTFvSmU5eGh1TVpoOTBpOXlqYy04Yy1NcDhoT1Zp?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:49:23+09:00",
+      "press": "뉴스미터",
+      "id": "85c9a521e5",
+      "source_id": "gn-gangnam-gu",
+      "kind": "news"
+    },
+    {
+      "title": "토지거래허가구역에서 계약서를 쓰고 나서 마음이 바뀌면",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUzFoWFJVc0dTVTB4MDVKWXY0Ulpwb1ZoTHhJdDl6bmdCRTdmMVVWY1p0dUZoTlRpQjR1eDI3ZXNhSDBGZkMxZ1pjd2dFekE?oc=5",
+      "summary": "",
+      "published": "2027-01-01T10:18:01+09:00",
+      "press": "로톡",
+      "id": "1dee996b9f",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "7개월 만에 내린 주담대 금리…얼어붙은 강남 녹일까",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yRnhCeFVOT3BTc2dXLTd5VU9iYjdROFlDUEpnS3JkTEtyb0R0VjR4SmpqeGdDbGFyd1FKVEVVbkJWNFBVcmdyQUJSYmQ?oc=5",
+      "summary": "",
+      "published": "2027-01-01T06:00:00+09:00",
+      "press": "아이뉴스24",
+      "id": "73fe5a1edc",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "강남 폭락하는데 동탄은 신고가…국평 19억1000만원에 거래",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nanprUm1rYXN5djk3V2M5QkNIMkhLb1dWNWhkSi1nb05qaXE4Y0dnS0pUZTh2YzdqUmhucmpaV3ZwaE11N3l1T0t4NUJUYk50U21RNlpvNUV1b3RXMTR1RXU2aC1rNVVZSmRWc29XTEFjUFI5WnVodXFtZ1pNc3fSAXNBVV95cUxQNC14azNEZ3BJbVpGcXNxX2NhQ05lZTBIQnRoSE1UbXgya2lNYUxPaEtlNkdBVEdpSlROZ0pybzdWQzhRaXJqTGtkZDNHRVk3dFh3QlBMRmxyNjZSN0hkZDRzTk13bDZGUEdRSGdKenNIbHBR?oc=5",
+      "summary": "",
+      "published": "2026-12-30T15:04:36+09:00",
+      "press": "땅집고",
+      "id": "4305110595",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 평균 월세 180만원 눈앞…전세 재계약엔 3250만원 더",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2RHFZLWFLcUFRd3hDQ1RUQXU2YnZyVkR5X1ZQVVlYb0pnbWNJSzNIVVFOQ1RpZTVnS0pmUmdtZnktaUxpZ3lpLWNGZFcta0x0a19uUzVuaTItOE0xbjdYa1JGQXh5elBKVFg4?oc=5",
+      "summary": "",
+      "published": "2026-12-30T16:57:20+09:00",
+      "press": "한국부동산뉴스",
+      "id": "69d6f2a69d",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "'강남 불패' 깨졌다…내년엔 '상저하고'?",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoUmptbk1ORnBsajJVNE9XSEhyb0lfV1pSdGxqdGxya2NidUliVnY5LUNJTEtBWnc3a2FoTzlfaElfNGdKeHd1ZFBqZTh6MXpGc2N5YlJuQ2HSAVhBVV95cUxQaFJqbW5NTkZwbGoyVTRPV0hIcm9JX1daUnRsanRscmtjYnVJYlZ2OS1DSUxLQVp3N2thaE85X2hJXzRnSnh3dWRQamU4ejF6RnNjeWJSbkNh?oc=5",
+      "summary": "",
+      "published": "2026-12-31T17:50:00+09:00",
+      "press": "SBS Biz",
+      "id": "6cd677f427",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "2027년 서울 집값 어디로?⋯상반기 조정 가능성에 '매수 신중론'",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsOTJBQWJOcnNGRV9BODgwaGxNN1pmODUzUUgtNU9kLTI0LVRwbUF5Qi00MnRIVkk2TFgxMnFyWndDaUkzWmN4NmJvckhoNTVPZVQxSTJZTlJvOVY1NlVhYUd6QThtUTBqYWJtR0VYOA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:39:11+09:00",
+      "press": "엠투데이",
+      "id": "b8df8c0542",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "“성과급 받고 사내대출 끼고”…반도체 직원 몰린 동탄, 집값 상승률 ‘1위’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Y05UVkRmc1FiUmIzeVF2YzZSNG91V3JIV1ZHRjhsSDBQUUZTdjhpRk1ia21qcHNLOGZSbjVZYjFuTldONzdhUHRUT0MzVEJQZ0pfY25HdjdZVTQ4Wi1CRUZ5UWFELVRHNGxj0gFvQVVfeXFMUG5aQi1TVUpYZDE3S25uMFhJbnN4M1lYTE5adHl2cUF3NE41dU5PMHNQY1JneV9ybHEzbzZRbTdJaFprNXEwQzBMOFVJLUZNcVZjUVdkUWhfNHFnVEdTQmpRSEJGWmx3U2VFZ19QcDZj?oc=5",
+      "summary": "",
+      "published": "2026-12-30T15:59:45+09:00",
+      "press": "더퍼블릭",
+      "id": "84f0de5367",
+      "source_id": "gn-togeo",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…전세가격도 보합 전환",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0N0hiQjdwYUJzdWl5bmNJT1FRemtyb0VaQ2U1bkxCaXB1b2lyZUx3MXV6OFZKUnhqS1Y5d2ZNdFhwR3NqTEhWcWxUUG5ocVlvQzhqQVA2OUZ6alF5ZmZ2S2xxQURzMTluQ1BYNWFiSnI?oc=5",
+      "summary": "",
+      "published": "2026-12-31T16:21:11+09:00",
+      "press": "코리아리포트",
+      "id": "ccf6f7dc9f",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "전국 아파트 매매 0.00% 보합·전세 0.04% 상승…서울 낙폭은 -0.08%로 둔화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12YjM4Qk5SNDJseTdibHU4c1lGS3FhQ25qX0I2azc4eVB3RFlTZVJkOE5sQkxEYklDNy0zbExuamhXbTZpdnR6TmJERmJrcTZWaUJ3dFpKejFtWVZzOVhtY2ZRTHRIbWRKRlE?oc=5",
+      "summary": "",
+      "published": "2027-01-01T13:56:57+09:00",
+      "press": "청년투데이",
+      "id": "c1e62b0f3e",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주 연속 하락…98주 오르던 전셋값도 ‘멈춤’",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0cGdnRG93cU4wdkt5dkNQN3BfV0tTNzRYTGpxNTlEX3FXOXoxNDNLU3dCZTc3em01N3BENGFKWF9YUzBLTU5SLVdjVU90RFY5S1pVM3RDclJ4VEJ5bGZWVlNZWU1wSkE?oc=5",
+      "summary": "",
+      "published": "2027-01-01T15:48:50+09:00",
+      "press": "서울STV뉴스",
+      "id": "d825c4b5df",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "99주 만의 보합 전환···서울 전세 숨 고르기, 내년 불안은 여전",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RNXY5UndCMkFrTTRkeWlPSWhZSGhxWUI3YUhMV2lOdjhxc1h5X1JUdUJvVVhSakZDQmZ3VmdzWVA4d0VIUW1ybFA3YkFhVUR5bXFnNVltX3NUZlJxSWNSYlNpaE5VVmoyTVE?oc=5",
+      "summary": "",
+      "published": "2026-12-31T15:10:22+09:00",
+      "press": "서울파이낸스",
+      "id": "c988ab6961",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz?oc=5",
+      "summary": "",
+      "published": "2026-12-31T19:33:06+09:00",
+      "press": "www.ebn.co.kr",
+      "id": "15d2486a48",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "“강남보다 비싸다고?”…원룸 월세 25% 뛴 이 동네",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iZ2U3SVpSNzVTblpCWDNoazREV2h1SFRDdXpDTlYxcmd2b1JZekx1dHZweENWY0NFcTJWeE0tTDJ5X2NQTUVfeWRsUXlKNW5Wc1hLMmJB?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:59:36+09:00",
+      "press": "매일경제",
+      "id": "243fc7dc27",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 전셋값 99주 만에 멈춰…송파 0.29% 내려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0a1dxODRuaWNOZ2wxckhtU213aVVlekhRS3BFVjRLWjdQcTFxeE84LWdEQ0Zia1ZZYnkxSFk4TG1lSjBuc01mdE9zbmQtWWZ0dGhuRm50WFR5NG1TOXUzQ3RXTW5uam83?oc=5",
+      "summary": "",
+      "published": "2026-12-31T19:20:00+09:00",
+      "press": "자본시장뉴스",
+      "id": "2b0828a12e",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 집값 0.09%까지 둔화…전세는 다시 넓어진 상승권",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EbjZYQlhHdnNSYjlHSFd2NnFMZS1XT3VoczFMdm5CT1NaQTZjSjNkVTZxMG1JSXg1QUItTU1FLXRXalpfUS04YmVZYjFxSVdReGxDbA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:22:07+09:00",
+      "press": ":: 위즈경제 ::",
+      "id": "ba01ac137a",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "올해 서울 아파트 매매 8.55%·전세 9.89% 급등… 전셋값 11년 만에 최고",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43Qkd4cmRjZ3JkZUFLa3ptX1FhZ1VNdktyTjdPQ1kzQWhQLVRuUmFPaU1jTW5WQ0NfMTlPWTY2dm5OTU9RWDQzeUQtUUVXUERrdXhkc2hmcTFTdGVOVll6amFlS05xWnBRSG53dA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T17:49:26+09:00",
+      "press": "서울뉴스통신",
+      "id": "0970eb17d4",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "박원갑 “내년은 부동산 세일 기간”…급매물 발굴이 관건 [집땅지성]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZdmNKM1VlbDJkaXh6eEQwNlVuZHNnRmxsOTdhY0lfZWZkdFlBOHVLRzd2VGVoRTQ4THJjV0Z2QTE5NVpZNWpqeGhQNjB0Y2ZDV2xXbw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:39:00+09:00",
+      "press": "이투데이",
+      "id": "dabaceec17",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "부동산 핫세일 내년 시작할 겁니다! ‘전세 만기 다가왔다면 준비해야 할 두 가지’ I 집땅지성 I 김인만, 박원갑 위원",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV0ItdUpadWxubUp5S0pfblV2NFJyWlB6eVMwb084dWUyUFhzZmpGdkloY2Jyb01XRnBIdEdXWHNyWHl0RDdWTWJTM0RzbmNPMWlaUmZFMWg0dmU4a1BJeERmNUVuTkRlOWJNQ2ZBVUYxdTVTVnYtZ3h6Yk16MDdGMTNn?oc=5",
+      "summary": "",
+      "published": "2026-12-30T18:00:29+09:00",
+      "press": "이투데이",
+      "id": "15322e7c3b",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인특례시, 강남대역~서울역 잇는 M4166번 광역급행버스 개통",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNY2xybjQ4OGJSZlJ5SUh0bzBTdkFzNVRwWGFfWHFleUwyNjM3Vm9uRFlJWS1Qb2ZVOFh2N1JwcVMxRWFmYkpERnZqRmhLc0ZxaURoZTF0eTc4SnctcXRpN2ZpcFc?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:44:17+09:00",
+      "press": "매일일보",
+      "id": "f4b16a2c3f",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "11월 서울 임대차 거래 10건 중 7건 ‘월세’…전세 5년 평균보다 30.7%↓",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kN1VNTXFDYzNHcjlrYm11bUdNN0oxdXVtREtnLTluMXJ3QWpmRFVMZXZZa2dxVkpTczFvNHlSVGRKMk9pU016YmV2c0dtdTBJRHFPQUhFcmNRNHBnbXJHc0VwWDRna2pf?oc=5",
+      "summary": "",
+      "published": "2026-12-31T11:29:00+09:00",
+      "press": "한겨레",
+      "id": "b2a3bcbe45",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인특례시, 강남대역~서울역 잇는 M4166번 개통",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01S2E4ekxwRmtsQW4tVzFHUXpyN2MtMnJVaDEyU2tXWEdqclp0dTRTWXI1bi14anA4Z3pqOGdSeTBmR2ExZDBQbEJ5Nkx4QVFBWVVHdUVhTDFmT0cxYU5SWVVzelJtWTA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:01:14+09:00",
+      "press": "이로운넷",
+      "id": "206302a2ad",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락, 전세는 99주 만에 보합 전환",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56aFQ2dVlRSlRveFVxNE5PNEx2NkpIZWFOeGY1c2xXSzd6M1ZPZnNMaFlQOTR0ZEFBNXF5UkxNbGp3OWVBZDZmRzN6RDBTN1AtNWVweDlhVXFzcm1BZ2R2dW0yQWh0YUJFRWd3X3BXZ0pfZw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T19:06:52+09:00",
+      "press": "스페셜타임스",
+      "id": "e13994c930",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "강남대역~서울역 M4166번, 1월 11일 첫 운행",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5za09tZVJia0g1enFMc1k2ZFlRaVVaN0tRZGtFR3pZU1JVT2w3QVNrOERKbEs2T0JQYXduN2Z1QkdTa2E3aTNoOHE0a2dOZ1J5a1Ntd21YalBkWVlJalVuNHJodkk2b19nMVJJWGV2cW0?oc=5",
+      "summary": "",
+      "published": "2026-12-31T12:38:38+09:00",
+      "press": "용인일보",
+      "id": "cdd2c28571",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "댓글 : 강남 하락 기사, 어설피 아는 게 가장 위험합니다",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV2x6TFJKSERwQWdsUWIwRlFlbXdxOTA2aWF0OVVoRU5NcDhhMmptMGNzM3VhSzE0ZXhCNHRBRkpheWVBLW10bTl6LUdBdlZzMHN1STNDd0ItV0tFMXFHR1l5YVdFeGphS01qS0l1UUtZN1d5UE1DNEdsYjF6UzM2c1NFTDk4UktiUFUtb0R3?oc=5",
+      "summary": "",
+      "published": "2026-12-30T14:00:00+09:00",
+      "press": "네이버 프리미엄콘텐츠",
+      "id": "a746c8103e",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트 전셋값 상승세, 99주만에 멈춰",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVZLaVdxWXNtZXVqQ19zZlJfMV9NaVRpT09iN3RGU2s0elNwYVNoMEFXWGtlVEtmZUZfaHdyT3lXZmdMcXNGbFc3WFNab0hpZFllVS1ZTXdfR1VINjdIWTM4S1FhLXdpUVBncU1hUmxVV19iVW9TRW52SEhybGZtUnVWZmR4bHVL?oc=5",
+      "summary": "",
+      "published": "2027-01-01T00:47:00+09:00",
+      "press": "조선일보",
+      "id": "1b0620bdf3",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "98주 연속 오른 서울 전세, 상승세 멈춰... 연내 하락 전환은 실패",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2lnRkZSLTUwNWlfNE5KMzZvb2o2eWpFQ2RYWFN6bWZSOTAxQXFPaHhCbTctOThsb0psQzZCRU9vMklGRS1renlOeEZsdUg0TXhYR3ZoTHNDUDJ3UE5aT2tpNXB2V2JTUUt2RFFCQlVpc2dXbmJ0WHVjempydXRSbmJZQW01VWxK?oc=5",
+      "summary": "",
+      "published": "2026-12-31T14:05:06+09:00",
+      "press": "조선일보",
+      "id": "91772ea6ea",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CbUNkdTdVRUxvcjVlU2NWSUg3YUZNRWhPa2FDZ1h4X29reE5uc3JRdzlOZkYwN0R6Vk9TVHhGT0pQZVJLaVlvQ2pUVi1sSGU3cV9BZ05OOEJYdjN5Mm5MRmE3ZEhaVmFGLVlB?oc=5",
+      "summary": "",
+      "published": "2026-12-31T13:52:51+09:00",
+      "press": "한국부동산뉴스",
+      "id": "56a94dcf67",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…올해 수도권 6.93%↑·지방 0.23%↑ : 네이버 블로그",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWY5LWFjaGVzMktJM1VHTzNqM3RPVmktSVZhMTBOY2FZRmU1NFRsVTZXemgzNjV5NVM1aFBTR0FXVFBHem1wX2lYMmMxbU1DTlNHdmhUWlM0VzRUTXhvNmM3bFFJMzBUZi1oVS1vaXppQUV3M3VNUVZWQjQzbkQtTmF2RGk0cUxvNEpRaGhqZw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T12:25:10+09:00",
+      "press": "Naver Blog",
+      "id": "7c97cee000",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인특례시 강남대역~서울역 M4166번 광역급행버스 운행",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CTkxfVVBTZmVsUnBmazE0dWNUNy1vQ1J3Q21RaU84eUlxei1QMFMzNzBjVXNtWUtEaTIxNm90cGZyblNtb3V3WldNYkdObl8zdTdVUFhQUm9vRjR4LXBwaUlacHBVNXJDU0ROVF8waUU?oc=5",
+      "summary": "",
+      "published": "2026-12-31T10:04:00+09:00",
+      "press": "인천일보",
+      "id": "f9a6e3bbf5",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "서울 월세 비중 70% 돌파…아파트도 절반 넘어 ‘전세의 월세화’ 가속",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ONExYOXl0dHVLUHc5TVN5dGxOajEyZ013MUFNdTc5MFJJOVA5N2I4aHJkRW9BNVdQeTIxVHRlR3A5a1l4Vm8wVm5VSVNFU0t0LThBTkRCTjdJeVVEa0NobHRWRHVPYVBDQ3pR0gFvQVVfeXFMT1BObXhFamg5NHM2QkpVa2NiTXpvVEQ0VVEwQURTVjVNRFNtbzNLU3FFeFVOZ1VERFI4ZEV3TlFRTzFPNHg4eDNwWXVaWElyeC1Wd2l6SGlxeGdsUmpGUjk4Z1BiaUxZaTRFNDR5bXcw?oc=5",
+      "summary": "",
+      "published": "2027-01-01T11:42:05+09:00",
+      "press": "더퍼블릭",
+      "id": "c7b22ed707",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "경매서 집 뺏긴 전세사기 피해자…공공임대 우선권 준다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BUVRqakk1OTh3WlFyeGRLNU1yNFgtUkJ1eWM0RkV4UG1JbjBDRHFYR0RVRzBybC13eExtWElSWWdrdGszSmp4TTJWQmlVQ0swLTRj0gFYQVVfeXFMTmRBd1dmYTh2eWItc3oyeUpGbkNmOVNKVHlTR3ZBcTZ1ZWZlR0s1V2djSUREVERhdmlYZ3pPV3FpV05fUG1yQ2VnM0ExWGNKQXhlclltUmZkVA?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:58:00+09:00",
+      "press": "SBS Biz",
+      "id": "933c96f019",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인 강남대역~서울역 잇는 M4166번, 내년 1월 11일 운행 시작",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HT3BHSXBIN0V1d1VrV0NzcmZNdmxnMDVEYUQ5SEVLT29pS01vWEFZcjNOUEdPSGhBaDczb2JURklDcjlMblVEbDZXb0x1RjJOVG1VQ0ZzU2swaVBJUXZV?oc=5",
+      "summary": "",
+      "published": "2026-12-31T07:38:45+09:00",
+      "press": "데일리엔뉴스",
+      "id": "348fb79b8c",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인특례시, 강남대역~서울역 M4166번 광역급행버스 1월 11일 개통…2층 전기저상버스 투입",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEWFZnbUVFZGxMem40LTgwUXAyaFR6TDdTZ3pUZkJnLThWUms3T3djaFNBQlJ3NlBtSTNDREFVS0tkX1hGUXBfVXpfd2hnZFJRalFLM2lrWlA2LWljdm00XzR0bWNzQldYbGlvUHZmaw?oc=5",
+      "summary": "",
+      "published": "2026-12-31T08:35:43+09:00",
+      "press": "월드장애인사랑뉴스",
+      "id": "32df678302",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인시, 강남대역~서울역 M4166번 광역급행버스 1월 11일 운행",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hNzdyQjdfNkxkaUQyQWE0UnloaDRDcTVjMTNaeWVoWnAzcTlpLUxRb2kxYURjcERGenVLZTZhR25LV3RZOE9KTzhsTEdpU21kU0k4aUpYUXFCM01rNkpmVUNMdTYzY1lNTUxaNnZ3?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:03:54+09:00",
+      "press": "국제뉴스",
+      "id": "c91b153429",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "용인 강남대역~서울역 M4166번 광역급행버스, 내년 1월 11일 운행 시작",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45UUl3ZVE0Qm4yckhtZzJvcFV5TDljdmhHdzNUTDRFT3QtWWx1OXVaSmdpem82T2RWX1NXR2Y1OWJoMVc4cXBxTWFOMzZOUlNHQzVpRmNfM2tjTHQ4TkROdGlMUGp3MEp2N0E?oc=5",
+      "summary": "",
+      "published": "2026-12-31T09:26:05+09:00",
+      "press": "www.skedaily.com",
+      "id": "2a14cfe86b",
+      "source_id": "gn-jeonse",
+      "kind": "news"
+    },
+    {
+      "title": "전세가율 9% 잠실엘스, 68% 광화문스페이스본…갭투자 격차",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXTkFEUy1pQTV1WExOeXE4T2VwNDJBd1dTUGZORWljT1c5LWt4Z1NSaHNyMVNlV01uMllsTW9kM3A4MlVRbnNhQklFVWFuc1VOWkNPZUFMNllURldTbHBZMkljQnZSZzNh0gFsQVVfeXFMUG03eVRMUXpFMTFHZG9zaWNMUkR2OGFadTVBVm9FY2Q3UGtETTdROENkVmcxb3B2NEdwbjBQZDRWY0RCZjFoNTNieEwwbUVPc0ZKZHVZT1AzQjRMbmtiYjJNZTV0NDJfVm9SNURD?oc=5",
+      "summary": "",
+      "published": "2027-01-01T11:10:00+09:00",
+      "press": "엔지오프레스",
+      "id": "69a4a45e76",
+      "source_id": "gn-gaepo-xi",
+      "kind": "news"
+    }
+  ],
+  "deals": [],
+  "log": [
+    {
+      "source": "gn-gaepo",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "source": "gn-gaepo-rebuild",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "gn-blesstige",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "gn-gangnam-price",
+      "ok": true,
+      "count": 43
+    },
+    {
+      "source": "gn-gangnam-apt",
+      "ok": true,
+      "count": 50
+    },
+    {
+      "source": "gn-policy",
+      "ok": true,
+      "count": 44
+    },
+    {
+      "source": "nv-gaepo",
+      "ok": false,
+      "error": "네이버 키 없음 (건너뜀)"
+    },
+    {
+      "source": "nv-gangnam",
+      "ok": false,
+      "error": "네이버 키 없음 (건너뜀)"
+    },
+    {
+      "source": "rss-hankyung",
+      "ok": true,
+      "count": 37
+    },
+    {
+      "source": "rss-mk",
+      "ok": true,
+      "count": 47
+    },
+    {
+      "source": "rss-yna",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "source": "rss-donga",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "source": "rss-sedaily",
+      "ok": true,
+      "count": 47
+    },
+    {
+      "source": "gn-gangnam-gu",
+      "ok": true,
+      "count": 23
+    },
+    {
+      "source": "gn-gaepo-jungbi",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "gn-togeo",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "source": "gn-jeonse",
+      "ok": true,
+      "count": 28
+    },
+    {
+      "source": "gn-ilwon",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "gn-honors",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "gn-gaepo-xi",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "gn-gaepo-forest",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "gn-firstier",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "molit",
+      "ok": false,
+      "error": "공공데이터 키 없음 (건너뜀)"
+    }
+  ]
+}
